@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026년 11월 22일 11:55 KST",
+  "date_label": "2026-11-22",
+  "weekday": "일요일",
+  "categories": {
+    "korea": [
+      {
+        "title_ko": "SK 회장이 한일 AI 인재 양성 프로그램을 촉구",
+        "importance": 5,
+        "summary_ko": "SK그룹 최태원 회장은 AI 시대에 대비해 교육 혁신이 필요하다고 강조하며, 한국과 일본 대학·기업이 공동으로 AI 인재를 양성할 것을 제안했다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261122/sk-chair-urges-korea-japan-joint-ai-talent-development-program",
+        "published": "2026-11-22 11:52 KST",
+        "stars": "★★★★★",
+        "category": "korea",
+        "category_ko": "한국"
+      },
+      {
+        "title_ko": "삼성·SK 하이닉스, AI 메모리 호황 속 배당률 급등",
+        "importance": 4,
+        "summary_ko": "삼성전자는 3분기 말 배당성향이 4.1%에서 18%로 상승했으며, SK하이닉스도 메모리 칩 수요 급증에 따라 배당률이 크게 늘었다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261122/samsung-electronics-sk-hynix-dividend-payout-ratios-surge-through-q3-amid-ai-boom",
+        "published": "2026-11-22 11:52 KST",
+        "stars": "★★★★☆",
+        "category": "korea",
+        "category_ko": "한국"
+      },
+      {
+        "title_ko": "전주 한옥마을, 슬로우 시 인증받다",
+        "importance": 3,
+        "summary_ko": "전라북도 전주에 위치한 전주한옥마을이 ‘슬로우 시’로 인정받아 방문객이 전통 가옥과 조용한 거리 풍경을 즐기고 있다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/opinion/20261122/visiting-jeonju-hanok-village",
+        "published": "2026-11-22 11:52 KST",
+        "stars": "★★★☆☆",
+        "category": "korea",
+        "category_ko": "한국"
+      },
+      {
+        "title_ko": "식료품 가격 상승, 저녁 외식 감소 촉발",
+        "importance": 2,
+        "summary_ko": "최근 식료품 가격 상승으로 가계 지출이 늘어나면서 외식 수요가 감소하고 있다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/opinion/20261122/grocery-prices-prompt-dinner-collection",
+        "published": "2026-11-22 11:52 KST",
+        "stars": "★★☆☆☆",
+        "category": "korea",
+        "category_ko": "한국"
+      }
+    ],
+    "us_politics": [
+      {
+        "title_ko": "트럼프, 연방 계약업체에 백악관 사전 검토 명령",
+        "importance": 5,
+        "summary_ko": "트럼프 대통령은 연방 계약업체가 의회 문의에 응답하기 전 백악관에 검토를 요청하고, 행정부가 특권이라고 판단하는 내용은 전달을 중단하도록 지시했다.",
+        "source": "NPR Politics",
+        "url": "https://www.npr.org/2026/11/21/g-s1-154966/trump-contractors-congress",
+        "published": "2026-11-22 07:40 KST",
+        "stars": "★★★★★",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "트럼프 제안 250피트 아치, 알링턴 국립묘지에 그림자 드리워",
+        "importance": 4,
+        "summary_ko": "트럼프 대통령이 제안한 250피트 높이의 아치는 알링턴 국립묘지에 그늘을 만들고, 건설 소음 등으로 방문객에게 영향을 줄 가능성이 있다.",
+        "source": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/for-families-of-the-fallen-trumps-proposed-arch-casts-a-shadow-over-arlington-national-cemetery",
+        "published": "2026-11-22 07:52 KST",
+        "stars": "★★★★☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "멕시코 마약왕, FBI 현장 총격전 후 체포",
+        "importance": 3,
+        "summary_ko": "마약 밀수와 고문 혐의를 받는 파우스토 이시드로·‘차포 이디스로’가 FBI와의 총격전 끝에 체포되었다.",
+        "source": "BBC US",
+        "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-22 10:25 KST",
+        "stars": "★★★☆☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "FBI, 범죄 데이터베이스 해킹 의혹 조사 중",
+        "importance": 2,
+        "summary_ko": "연방수사국은 국가범죄정보센터(NCIC) 데이터베이스가 해킹된 정황을 조사하고 있다.",
+        "source": "BBC US",
+        "url": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-22 09:10 KST",
+        "stars": "★★☆☆☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      }
+    ],
+    "world": [
+      {
+        "title_ko": "가자지구 주민, 이스라엘 공습에 맞서 시위",
+        "importance": 5,
+        "summary_ko": "가자지구 시장은 이스라엘 군이 주거지를 파괴하며 ‘점진적 추방’ 정책을 시행하고 있다고 주장했다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/22/displaced-palestinians-protest-as-israeli-air-strikes-continue-in-gaza?traffic_source=rss",
+        "published": "2026-11-22 11:14 KST",
+        "stars": "★★★★★",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "프랑스 전역에서 시위 격화, 경찰 진압",
+        "importance": 4,
+        "summary_ko": "프랑스는 주말 연속 시위가 이어지며 경찰이 군중을 해산시키기 위해 충돌을 벌이고 있다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/clashes-erupt-across-france-in-another-night-of-protest?traffic_source=rss",
+        "published": "2026-11-22 09:37 KST",
+        "stars": "★★★★☆",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "페루 지진 발생, 영화관 관객 대피",
+        "importance": 3,
+        "summary_ko": "페루에서 지진이 발생해 영화관 관객들이 급히 대피했다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/moviegoers-head-for-the-exits-as-quake-strikes-peru?traffic_source=rss",
+        "published": "2026-11-22 10:07 KST",
+        "stars": "★★★☆☆",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "스콧 베센트, 이란 우려 속 미군 기지에 거주",
+        "importance": 2,
+        "summary_ko": "미 재무장관 스콧 베센트는 이란 위협에 대비해 미군 기지에 계속 거주하고 있다고 밝혔다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/bessent-confirms-hes-living-on-us-military-base-over-iran-fears?traffic_source=rss",
+        "published": "2026-11-22 11:05 KST",
+        "stars": "★★☆☆☆",
+        "category": "world",
+        "category_ko": "세계"
+      }
+    ],
+    "finance": [
+      {
+        "title_ko": "아마존, AI 스타트업 Decart 인수 협상 중",
+        "importance": 5,
+        "summary_ko": "아마존은 AI 스타트업 Decart를 75억 달러 규모로 인수하려는 협상을 진행 중이며, 이는 AWS가 엔비디아와 경쟁하기 위한 전략이다.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1",
+        "published": "2026-11-22 02:21 KST",
+        "stars": "★★★★★",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "COP31, 사우디와 화석연료 퇴출 논쟁으로 교착",
+        "importance": 4,
+        "summary_ko": "COP31 기후 정상회담에서 일부 국가가 사우디아라비아와 동맹을 겨냥해 화석연료 단계적 퇴출을 추진하려다 교착 상태에 빠졌다.",
+        "source": "The Guardian Business",
+        "url": "https://www.theguardian.com/environment/2026/nov/21/climate-talks-stall-countries-mull-showdown-saudi-arabia-over-fossil-fuels",
+        "published": "2026-11-22 04:43 KST",
+        "stars": "★★★★☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "AI 도구가 리만 가설 해결에 기여, 수학자 검증",
+        "importance": 3,
+        "summary_ko": "Anthropic의 AI 도구가 19세기 리만 가설 해결에 도움을 주었다는 주장이 수학자들에 의해 검증되었다.",
+        "source": "The Guardian Business",
+        "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
+        "published": "2026-11-22 05:15 KST",
+        "stars": "★★★☆☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "인도 보험업계, 수수료 상한 규제에 반발",
+        "importance": 2,
+        "summary_ko": "인도 보험 부문은 제안된 수수료 상한이 외국인 투자 확대와 시장 성장에 제동을 걸 것이라며 반대하고 있다.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/2e67313b-d6c5-4e62-bd50-14639fe5ef95?syn-25a6b1a6=1",
+        "published": "2026-11-22 10:30 KST",
+        "stars": "★★☆☆☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      }
+    ],
+    "tech": [
+      {
+        "title_ko": "Signal, AI 감시 위협에 대비해 스크린샷 제한",
+        "importance": 5,
+        "summary_ko": "Signal은 AI 기반 감시 위험에 대응하기 위해 안드로이드와 iOS 앱에서 스크린샷 기능을 제한했다.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+        "published": "2026-11-22 06:37 KST",
+        "stars": "★★★★★",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "UN, ‘킬러 로봇’ 규제 논의 결렬 후 옵션 논의 시작",
+        "importance": 4,
+        "summary_ko": "제네바에서 열린 UN 회의는 자율 무기 규제에 합의에 이르지 못했지만, 향후 옵션을 논의하기로 했다.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+        "published": "2026-11-22 05:03 KST",
+        "stars": "★★★★☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "Nvidia, 실적과 경영진 의견 차이 부각",
+        "importance": 3,
+        "summary_ko": "Nvidia의 최신 실적 발표와 경영진이 Jensen Huang 복귀를 요구하는 목소리 사이에 큰 차이가 나타났다.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+        "published": "2026-11-22 06:07 KST",
+        "stars": "★★★☆☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "아마존, NYC 의회 배송 라벨 규제에 맞서 소송 제기",
+        "importance": 2,
+        "summary_ko": "아마존은 뉴욕시 의회의 배송 라벨 규제가 주문당 비용을 5달러까지 올릴 수 있다며 법적 대응을 준비하고 있다.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
+        "published": "2026-11-22 06:59 KST",
+        "stars": "★★☆☆☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      }
+    ]
+  },
+  "daily_summary": "AI 인재 양성을 위한 한일 협력 제안과 메모리 기업들의 배당률 급등이 눈에 띈다. 식료품 가격 상승으로 외식 감소와 가자지구·프랑스 등지의 사회·정치 시위가 확대되고 있다. 아마존의 AI 스타트업 인수 협상, COP31에서의 화석연료 퇴출 논쟁, 그리고 AI 도구가 리만 가설 연구에 기여하는 등 기술·환경 분야에서도 주요 움직임이 나타난다.",
+  "key_keywords": [
+    "AI 인재",
+    "배당률",
+    "식료품 가격",
+    "COP31"
+  ],
+  "analysis_provider": "groq",
+  "analysis_status": "ai",
+  "raw_counts": {
+    "world": 24,
+    "us_politics": 19,
+    "tech": 18,
+    "finance": 19,
+    "korea": 24
+  },
+  "source_report": {
+    "BBC World": {
+      "status": "ok",
+      "articles": 12,
+      "elapsed_ms": 206
+    },
+    "Al Jazeera": {
+      "status": "ok",
+      "articles": 25,
+      "elapsed_ms": 138
+    },
+    "DW World": {
+      "status": "ok",
+      "articles": 6,
+      "elapsed_ms": 41
+    },
+    "NPR Politics": {
+      "status": "ok",
+      "articles": 5,
+      "elapsed_ms": 96
+    },
+    "BBC US": {
+      "status": "ok",
+      "articles": 3,
+      "elapsed_ms": 366
+    },
+    "PBS NewsHour": {
+      "status": "ok",
+      "articles": 11,
+      "elapsed_ms": 506
+    },
+    "BBC Tech": {
+      "status": "ok",
+      "articles": 0,
+      "elapsed_ms": 323
+    },
+    "The Verge": {
+      "status": "ok",
+      "articles": 10,
+      "elapsed_ms": 109
+    },
+    "TechCrunch": {
+      "status": "ok",
+      "articles": 6,
+      "elapsed_ms": 89
+    },
+    "Ars Technica": {
+      "status": "ok",
+      "articles": 2,
+      "elapsed_ms": 87
+    },
+    "BBC Business": {
+      "status": "ok",
+      "articles": 1,
+      "elapsed_ms": 72
+    },
+    "Financial Times": {
+      "status": "ok",
+      "articles": 5,
+      "elapsed_ms": 979
+    },
+    "The Guardian Business": {
+      "status": "ok",
+      "articles": 13,
+      "elapsed_ms": 166
+    },
+    "Yonhap English": {
+      "status": "ok",
+      "articles": 11,
+      "elapsed_ms": 144
+    },
+    "Korea Times": {
+      "status": "ok",
+      "articles": 16,
+      "elapsed_ms": 154
+    },
+    "BBC Asia": {
+      "status": "ok",
+      "articles": 0,
+      "elapsed_ms": 427
+    }
+  }
+}
