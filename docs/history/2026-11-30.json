@@ -1,224 +1,156 @@
 {
-  "generated_at": "2026년 11월 30일 01:23 KST",
+  "generated_at": "2026년 11월 30일 08:13 KST",
   "date_label": "2026-11-30",
   "weekday": "월요일",
   "categories": {
     "korea": [
       {
-        "title_ko": "이재명 대통령, 북한 지도자 중국 방문 가능성 언급",
+        "title_ko": "정부 지원 AI 에이전트, 내달 정식 출시 예정",
         "importance": 5,
-        "summary_ko": "이재명 대통령은 북한 지도자 김정은의 중국 방문 가능성을 언급했지만 아직 확정되지 않았다고 밝혔다.",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261129002352315",
-        "published": "2026-11-29 18:41 KST",
+        "summary_ko": "정부 프로그램으로 개발된 AI 에이전트가 다음 달부터 시민에게 무료로 제공돼 국내 AI 서비스 경쟁이 격화될 전망이다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle",
+        "published": "2026-11-30 08:12 KST",
         "stars": "★★★★★",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "북중 정상회담 예측 어려움",
+        "title_ko": "인노스페이스, 브라질서 서브오비탈 로켓 시험비행 성공",
         "importance": 4,
-        "summary_ko": "이재명 대통령은 북한과 중국 간 정상회담 일정과 결과를 예측하기 어렵다고 말했다.",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261129002351315",
-        "published": "2026-11-29 17:45 KST",
+        "summary_ko": "인노스페이스는 브라질 알칸타라 발사장에서 업그레이드된 서브오비탈 로켓 '세빗'을 발사해 최고 고도 28.6km를 기록했다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261130/innospace-successfully-conducts-test-flight-of-suborbital-rocket-from-brazil",
+        "published": "2026-11-30 08:12 KST",
         "stars": "★★★★☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "이재명 대통령, 법무부 장관 임명 승인",
+        "title_ko": "한국 은행, 3분기 자기자본비율 상승",
         "importance": 3,
-        "summary_ko": "이재명 대통령은 새로운 법무부 장관 임명을 공식적으로 승인했다.",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261129002000320",
-        "published": "2026-11-29 16:27 KST",
+        "summary_ko": "금융감독원 자료에 따르면 17개 은행의 평균 자기자본비율이 15.79%에서 16.02%로 상승했다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/banking-finance/20261130/banks-capital-adequacy-ratio-up-in-q3",
+        "published": "2026-11-30 08:12 KST",
         "stars": "★★★☆☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "김정은 중국 방문 조짐 포착",
+        "title_ko": "중국 드라마, 한국 스트리밍 시청자 대다수 사로잡아",
         "importance": 2,
-        "summary_ko": "북한 지도자 김정은이 조만간 중국을 방문할 가능성을 시사하는 준비 징후가 포착되었다.",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261129001900315",
-        "published": "2026-11-29 15:41 KST",
+        "summary_ko": "중국 TV 시리즈가 한국 스트리밍 플랫폼 외국 드라마 상위 20개 중 절반 이상을 차지하며 주류 시청층에 진입했다.",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261130/how-chinese-dramas-win-over-koreas-streaming-audiences",
+        "published": "2026-11-30 08:12 KST",
         "stars": "★★☆☆☆",
         "category": "korea",
         "category_ko": "한국"
       }
     ],
-    "us_politics": [
-      {
-        "title_ko": "주정부가 투표 접근성 확대 방안 5가지",
-        "importance": 4,
-        "summary_ko": "민주당이 주도한 선거 승리 이후 애리조나, 펜실베니아, 위스콘신 등에서 투표권 확대와 투표소 접근성 개선 방안이 논의될 전망이다.",
-        "source": "NPR Politics",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-        "published": "2026-11-29 19:00 KST",
-        "stars": "★★★★☆",
-        "category": "us_politics",
-        "category_ko": "미국 정치"
-      },
-      {
-        "title_ko": "대법원, 공격무기 금지법 위헌 여부 심리",
-        "importance": 3,
-        "summary_ko": "대법원은 공격무기 금지법이 제2수정헌법에 위배되는지 여부를 최종 판단할 예정이다.",
-        "source": "PBS NewsHour",
-        "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
-        "published": "2026-11-29 07:57 KST",
-        "stars": "★★★☆☆",
-        "category": "us_politics",
-        "category_ko": "미국 정치"
-      },
-      {
-        "title_ko": "양당 협력 새 시대? 의회 논의",
-        "importance": 2,
-        "summary_ko": "Nvidia CEO 젠슨 황이 의회 청문회에서 질문을 받으며, 공화당 일부가 민주당의 관세 완화 정책을 지지할 가능성이 제기되었다.",
-        "source": "NPR Politics",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-        "published": "2026-11-29 22:06 KST",
-        "stars": "★★☆☆☆",
-        "category": "us_politics",
-        "category_ko": "미국 정치"
-      }
-    ],
-    "world": [
-      {
-        "title_ko": "이스라엘 정착민, 스페인 기자 폭행",
-        "importance": 4,
-        "summary_ko": "예리코에서 정착민이 스페인 기자를 벽에 밀쳐 폭행했으며, 이때 이스라엘 군인들은 방관했다.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-        "published": "2026-11-30 00:58 KST",
-        "stars": "★★★★☆",
-        "category": "world",
-        "category_ko": "세계"
-      },
-      {
-        "title_ko": "DR콩고 에볼라 사망자 6천명 돌파",
-        "importance": 3,
-        "summary_ko": "무장 충돌과 의료 서비스 부족으로 DR콩고의 에볼라 사망자가 6천명을 넘어 최악의 발병 상황이 지속되고 있다.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-        "published": "2026-11-30 00:13 KST",
-        "stars": "★★★☆☆",
-        "category": "world",
-        "category_ko": "세계"
-      },
-      {
-        "title_ko": "아르헨티나, 포클랜드 해양 시추 중단 요구 기각",
-        "importance": 2,
-        "summary_ko": "국제 재판소가 미국·이스라엘이 진행 중인 포클랜드 해양 시추 프로젝트를 중단하라는 아르헨티나의 요청을 기각했다.",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-        "published": "2026-11-30 00:30 KST",
-        "stars": "★★☆☆☆",
-        "category": "world",
-        "category_ko": "세계"
-      }
-    ],
+    "us_politics": [],
+    "world": [],
     "finance": [],
     "tech": []
   },
-  "daily_summary": "오늘 한국에서는 이재명 대통령이 북한 지도자의 중국 방문 가능성을 언급하며, 법무부 장관 임명을 승인했다. 미국에서는 민주당 주도 선거 승리 후 투표 접근성 확대 논의와 대법원의 공격무기 금지법 위헌 심리가 주요 이슈다. 세계적으로는 예리코에서 이스라엘 정착민이 스페인 기자를 폭행한 사건과 DR콩고의 에볼라 사망자 수가 6천명을 넘어선 것이 큰 관심을 끈다.",
+  "daily_summary": "스페인 총선에서 보수와 극우가 승리하며 유럽 전반의 이민 규제 요구가 강화될 조짐을 보이고 있다. 한국에서는 정부 주도 AI 에이전트 출시와 인노스페이스의 서브오비탈 로켓 성공 등 기술 분야가 활발히 진행 중이며, 은행들의 자기자본비율이 소폭 상승했다. 한편, 중국 드라마가 한국 스트리밍 시장에서 큰 인기를 얻고 있다.",
   "key_keywords": [
-    "이재명",
-    "북한",
-    "투표",
-    "에볼라",
-    "정착민"
+    "AI 에이전트",
+    "서브오비탈 로켓",
+    "자기자본비율",
+    "중국 드라마"
   ],
   "analysis_provider": "groq",
   "analysis_status": "ai",
   "raw_counts": {
     "world": 24,
-    "us_politics": 11,
-    "tech": 12,
+    "us_politics": 3,
+    "tech": 21,
     "finance": 24,
-    "korea": 20
+    "korea": 24
   },
   "source_report": {
     "BBC World": {
       "status": "ok",
-      "articles": 13,
-      "elapsed_ms": 327
+      "articles": 8,
+      "elapsed_ms": 267
     },
     "Al Jazeera": {
       "status": "ok",
       "articles": 25,
-      "elapsed_ms": 341
+      "elapsed_ms": 177
     },
     "DW World": {
       "status": "ok",
-      "articles": 2,
-      "elapsed_ms": 1678
+      "articles": 3,
+      "elapsed_ms": 217
     },
     "NPR Politics": {
       "status": "ok",
       "articles": 3,
-      "elapsed_ms": 567
+      "elapsed_ms": 108
     },
     "BBC US": {
       "status": "ok",
-      "articles": 2,
-      "elapsed_ms": 392
+      "articles": 0,
+      "elapsed_ms": 374
     },
     "PBS NewsHour": {
-      "status": "ok",
-      "articles": 6,
-      "elapsed_ms": 41561
+      "status": "error",
+      "articles": 0,
+      "error": "HTTPSConnectionPool(host='www.pbs.org', port=443): Max retries exceeded with url: /newshour/feeds/rss/headlines (Caused by NewConnectionError(\"HTTPSConnection(h",
+      "elapsed_ms": 2057
     },
     "BBC Tech": {
       "status": "ok",
       "articles": 0,
-      "elapsed_ms": 691
+      "elapsed_ms": 535
     },
     "The Verge": {
       "status": "ok",
-      "articles": 8,
-      "elapsed_ms": 698
+      "articles": 10,
+      "elapsed_ms": 1186
     },
     "TechCrunch": {
       "status": "ok",
-      "articles": 4,
-      "elapsed_ms": 221
+      "articles": 10,
+      "elapsed_ms": 163
     },
     "Ars Technica": {
       "status": "ok",
-      "articles": 0,
-      "elapsed_ms": 302
+      "articles": 1,
+      "elapsed_ms": 280
     },
     "BBC Business": {
       "status": "ok",
       "articles": 6,
-      "elapsed_ms": 148
+      "elapsed_ms": 140
     },
     "Financial Times": {
       "status": "ok",
-      "articles": 9,
-      "elapsed_ms": 1103
+      "articles": 8,
+      "elapsed_ms": 937
     },
     "The Guardian Business": {
       "status": "ok",
-      "articles": 20,
-      "elapsed_ms": 713
+      "articles": 24,
+      "elapsed_ms": 351
     },
     "Yonhap English": {
       "status": "ok",
-      "articles": 18,
-      "elapsed_ms": 668
+      "articles": 21,
+      "elapsed_ms": 198
     },
     "Korea Times": {
-      "status": "empty",
-      "articles": 0,
-      "elapsed_ms": 1033
+      "status": "ok",
+      "articles": 5,
+      "elapsed_ms": 207
     },
     "BBC Asia": {
       "status": "ok",
-      "articles": 2,
-      "elapsed_ms": 551
+      "articles": 1,
+      "elapsed_ms": 351
     }
   }
 }
