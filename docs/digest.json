@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026년 11월 30일 08:13 KST",
-  "date_label": "2026-11-30",
-  "weekday": "월요일",
+  "generated_at": "2026년 12월 05일 17:36 KST",
+  "date_label": "2026-12-05",
+  "weekday": "토요일",
   "categories": {
     "korea": [
       {
-        "title_ko": "정부 지원 AI 에이전트, 내달 정식 출시 예정",
+        "title_ko": "비(Rain), 콘서트 전 병원 방문 후 건강 우려 제기",
         "importance": 5,
-        "summary_ko": "정부 프로그램으로 개발된 AI 에이전트가 다음 달부터 시민에게 무료로 제공돼 국내 AI 서비스 경쟁이 격화될 전망이다.",
+        "summary_ko": "비가 솔로 콘서트 몇 시간 전 병원에서 정맥주사를 맞는 사진을 SNS에 올렸다가 삭제해 팬들 사이에 건강 우려가 퍼졌다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle",
-        "published": "2026-11-30 08:12 KST",
+        "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261205/rain-sparks-health-concerns-after-hospital-visit-on-concert-day",
+        "published": "2026-12-05 17:32 KST",
         "stars": "★★★★★",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "인노스페이스, 브라질서 서브오비탈 로켓 시험비행 성공",
+        "title_ko": "게이츠 재단, 서울에 사무소 개설",
         "importance": 4,
-        "summary_ko": "인노스페이스는 브라질 알칸타라 발사장에서 업그레이드된 서브오비탈 로켓 '세빗'을 발사해 최고 고도 28.6km를 기록했다.",
+        "summary_ko": "게이츠 재단이 한국의 바이오·R&D·디지털 혁신 역량을 활용해 글로벌 보건 협력을 확대하기 위해 서울에 사무소를 열었다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/business/tech-science/20261130/innospace-successfully-conducts-test-flight-of-suborbital-rocket-from-brazil",
-        "published": "2026-11-30 08:12 KST",
+        "url": "https://www.koreatimes.co.kr/business/20261205/gates-foundation-opens-office-in-seoul",
+        "published": "2026-12-05 17:32 KST",
         "stars": "★★★★☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "한국 은행, 3분기 자기자본비율 상승",
+        "title_ko": "AI 오류로 여성 직원에게 업무가 전가돼",
         "importance": 3,
-        "summary_ko": "금융감독원 자료에 따르면 17개 은행의 평균 자기자본비율이 15.79%에서 16.02%로 상승했다.",
+        "summary_ko": "AI 자동화가 고객센터에 새로운 문제를 일으키며, 한국 금융 서비스 센터에서는 AI가 전화를 걸어오면서 여성 직원들이 추가 업무를 맡게 되었다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/business/banking-finance/20261130/banks-capital-adequacy-ratio-up-in-q3",
-        "published": "2026-11-30 08:12 KST",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261205/when-ai-fails-women-in-korea-are-left-to-pick-up-the-pieces",
+        "published": "2026-12-05 17:32 KST",
         "stars": "★★★☆☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "중국 드라마, 한국 스트리밍 시청자 대다수 사로잡아",
+        "title_ko": "2027년 2분기 전까지 새 한국 축구협회장 선출 예상",
         "importance": 2,
-        "summary_ko": "중국 TV 시리즈가 한국 스트리밍 플랫폼 외국 드라마 상위 20개 중 절반 이상을 차지하며 주류 시청층에 진입했다.",
+        "summary_ko": "아시안 축구 연맹 관계자는 이해관계자 논의 후 내년 2분기 말까지 한국 축구협회장 선거가 진행될 것이라고 밝혔다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261130/how-chinese-dramas-win-over-koreas-streaming-audiences",
-        "published": "2026-11-30 08:12 KST",
+        "url": "https://www.koreatimes.co.kr/sports/20261205/election-for-new-s-korean-football-chief-expected-by-end-of-q2-in-2027-official",
+        "published": "2026-12-05 17:32 KST",
         "stars": "★★☆☆☆",
         "category": "korea",
         "category_ko": "한국"
@@ -54,103 +54,101 @@
     "finance": [],
     "tech": []
   },
-  "daily_summary": "스페인 총선에서 보수와 극우가 승리하며 유럽 전반의 이민 규제 요구가 강화될 조짐을 보이고 있다. 한국에서는 정부 주도 AI 에이전트 출시와 인노스페이스의 서브오비탈 로켓 성공 등 기술 분야가 활발히 진행 중이며, 은행들의 자기자본비율이 소폭 상승했다. 한편, 중국 드라마가 한국 스트리밍 시장에서 큰 인기를 얻고 있다.",
+  "daily_summary": "오늘은 한국 연예인 비의 병원 방문으로 팬들의 건강 우려가 커졌으며, 게이츠 재단이 서울에 사무소를 열어 글로벌 보건 협력을 강화한다는 소식이 전해졌다. 동시에 AI 자동화 오류로 여성 직원들의 업무 부담이 늘어나고, 내년 2분기까지 새 축구협회장 선출이 예정돼 축구계에도 변화가 기대된다.",
   "key_keywords": [
-    "AI 에이전트",
-    "서브오비탈 로켓",
-    "자기자본비율",
-    "중국 드라마"
+    "Rain",
+    "AI"
   ],
   "analysis_provider": "groq",
   "analysis_status": "ai",
   "raw_counts": {
     "world": 24,
-    "us_politics": 3,
-    "tech": 21,
+    "us_politics": 24,
+    "tech": 24,
     "finance": 24,
     "korea": 24
   },
   "source_report": {
     "BBC World": {
       "status": "ok",
-      "articles": 8,
-      "elapsed_ms": 267
+      "articles": 25,
+      "elapsed_ms": 313
     },
     "Al Jazeera": {
       "status": "ok",
       "articles": 25,
-      "elapsed_ms": 177
+      "elapsed_ms": 213
     },
     "DW World": {
       "status": "ok",
-      "articles": 3,
-      "elapsed_ms": 217
+      "articles": 9,
+      "elapsed_ms": 78
     },
     "NPR Politics": {
       "status": "ok",
-      "articles": 3,
-      "elapsed_ms": 108
+      "articles": 7,
+      "elapsed_ms": 68
     },
     "BBC US": {
       "status": "ok",
-      "articles": 0,
-      "elapsed_ms": 374
+      "articles": 14,
+      "elapsed_ms": 350
     },
     "PBS NewsHour": {
-      "status": "error",
-      "articles": 0,
-      "error": "HTTPSConnectionPool(host='www.pbs.org', port=443): Max retries exceeded with url: /newshour/feeds/rss/headlines (Caused by NewConnectionError(\"HTTPSConnection(h",
-      "elapsed_ms": 2057
+      "status": "ok",
+      "articles": 20,
+      "elapsed_ms": 578
     },
     "BBC Tech": {
       "status": "ok",
-      "articles": 0,
-      "elapsed_ms": 535
+      "articles": 7,
+      "elapsed_ms": 82
     },
     "The Verge": {
       "status": "ok",
       "articles": 10,
-      "elapsed_ms": 1186
+      "elapsed_ms": 167
     },
     "TechCrunch": {
       "status": "ok",
       "articles": 10,
-      "elapsed_ms": 163
+      "elapsed_ms": 142
     },
     "Ars Technica": {
       "status": "ok",
-      "articles": 1,
-      "elapsed_ms": 280
+      "articles": 12,
+      "elapsed_ms": 386
     },
     "BBC Business": {
       "status": "ok",
-      "articles": 6,
-      "elapsed_ms": 140
+      "articles": 14,
+      "elapsed_ms": 222
     },
     "Financial Times": {
       "status": "ok",
-      "articles": 8,
-      "elapsed_ms": 937
+      "articles": 11,
+      "elapsed_ms": 952
     },
     "The Guardian Business": {
-      "status": "ok",
-      "articles": 24,
-      "elapsed_ms": 351
+      "status": "error",
+      "articles": 0,
+      "error": "HTTPSConnectionPool(host='www.theguardian.com', port=443): Max retries exceeded with url: /uk/business/rss (Caused by NameResolutionError(\"HTTPSConnection(host=",
+      "elapsed_ms": 11068
     },
     "Yonhap English": {
       "status": "ok",
-      "articles": 21,
-      "elapsed_ms": 198
+      "articles": 11,
+      "elapsed_ms": 1694
     },
     "Korea Times": {
       "status": "ok",
-      "articles": 5,
-      "elapsed_ms": 207
+      "articles": 40,
+      "elapsed_ms": 382
     },
     "BBC Asia": {
       "status": "ok",
-      "articles": 1,
-      "elapsed_ms": 351
+      "articles": 4,
+      "elapsed_ms": 228
     }
   }
 }
