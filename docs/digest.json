@@ -1,154 +1,334 @@
 {
-  "generated_at": "2026년 12월 05일 17:36 KST",
-  "date_label": "2026-12-05",
-  "weekday": "토요일",
+  "generated_at": "2026년 12월 06일 07:00 KST",
+  "date_label": "2026-12-06",
+  "weekday": "일요일",
   "categories": {
     "korea": [
       {
-        "title_ko": "비(Rain), 콘서트 전 병원 방문 후 건강 우려 제기",
+        "title_ko": "고대 지도 상인, 한국의 역사적 위치를 지도에 표시",
         "importance": 5,
-        "summary_ko": "비가 솔로 콘서트 몇 시간 전 병원에서 정맥주사를 맞는 사진을 SNS에 올렸다가 삭제해 팬들 사이에 건강 우려가 퍼졌다.",
+        "summary_ko": "유럽 지도에서 16~18세기 한국은 섬으로 오인되었고, 동쪽 바다를 ‘한국해’ 혹은 ‘코리아 해’라 표기한 사례가 존재한다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261205/rain-sparks-health-concerns-after-hospital-visit-on-concert-day",
-        "published": "2026-12-05 17:32 KST",
+        "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261206/antiquarian-map-dealer-charts-koreas-place-in-history",
+        "published": "2026-12-06 06:57 KST",
         "stars": "★★★★★",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "게이츠 재단, 서울에 사무소 개설",
+        "title_ko": "단양 동굴, 겨울에도 온화한 지하 온천 같은 휴양지",
         "importance": 4,
-        "summary_ko": "게이츠 재단이 한국의 바이오·R&D·디지털 혁신 역량을 활용해 글로벌 보건 협력을 확대하기 위해 서울에 사무소를 열었다.",
+        "summary_ko": "북청도 단양의 자연동굴은 겨울에도 일정한 온도를 유지해 방문객이 늘고 있다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/business/20261205/gates-foundation-opens-office-in-seoul",
-        "published": "2026-12-05 17:32 KST",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261206/escape-winter-chill-in-danyangs-caves-where-its-spring-underground",
+        "published": "2026-12-06 06:57 KST",
         "stars": "★★★★☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "AI 오류로 여성 직원에게 업무가 전가돼",
-        "importance": 3,
-        "summary_ko": "AI 자동화가 고객센터에 새로운 문제를 일으키며, 한국 금융 서비스 센터에서는 AI가 전화를 걸어오면서 여성 직원들이 추가 업무를 맡게 되었다.",
+        "title_ko": "AI·카메라 활용 시험 부정, 코딩 미숙 기자도 쉽게 구현",
+        "importance": 4,
+        "summary_ko": "AI와 소형 카메라를 이용한 세무사 시험 부정 사례가 밝혀졌으며, 이는 대학수학능력시험과 대학 입시 논술에서도 유사 사례가 포착돼 AI 부정이 확산될 우려가 있다.",
         "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/southkorea/society/20261205/when-ai-fails-women-in-korea-are-left-to-pick-up-the-pieces",
-        "published": "2026-12-05 17:32 KST",
-        "stars": "★★★☆☆",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261206/recreating-ai-assisted-cheating-reporter-with-zero-coding-skills-finds-it-alarmingly-easy",
+        "published": "2026-12-06 06:57 KST",
+        "stars": "★★★★☆",
         "category": "korea",
         "category_ko": "한국"
       },
       {
-        "title_ko": "2027년 2분기 전까지 새 한국 축구협회장 선출 예상",
-        "importance": 2,
-        "summary_ko": "아시안 축구 연맹 관계자는 이해관계자 논의 후 내년 2분기 말까지 한국 축구협회장 선거가 진행될 것이라고 밝혔다.",
-        "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/sports/20261205/election-for-new-s-korean-football-chief-expected-by-end-of-q2-in-2027-official",
-        "published": "2026-12-05 17:32 KST",
-        "stars": "★★☆☆☆",
+        "title_ko": "한국·머쿠소르, 자유무역협정 협상 재개",
+        "importance": 3,
+        "summary_ko": "한국 무역부는 남미 블록 머쿠소르와의 FTA 협상을 다시 시작한다는 입장을 밝혔다.",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261205000751320",
+        "published": "2026-12-05 21:06 KST",
+        "stars": "★★★☆☆",
         "category": "korea",
         "category_ko": "한국"
       }
     ],
-    "us_politics": [],
-    "world": [],
-    "finance": [],
-    "tech": []
+    "us_politics": [
+      {
+        "title_ko": "미군, 포트 후드 공격자 사형 집행—총살 방식",
+        "importance": 5,
+        "summary_ko": "1961년 이후 처음으로 미군이 사형을 집행했으며, 사형은 총살로 진행되었다.",
+        "source": "BBC US",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-06 06:48 KST",
+        "stars": "★★★★★",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "트럼프, 재즈 가수 빌리 할리데이 등 다수에게 사면",
+        "importance": 4,
+        "summary_ko": "트럼프 대통령은 1947년 마약 혐의로 복역한 빌리 할리데이를 포함해 수십 명에게 사면을 선언했다.",
+        "source": "NPR Politics",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+        "published": "2026-12-06 03:25 KST",
+        "stars": "★★★★☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "루이지 망지오네, 사형 선고 전 사과문 제출",
+        "importance": 3,
+        "summary_ko": "망지오네는 법원 서류에서 자신에 대한 찬사는 부당하다고 밝히며 25년 이하 형을 구형하고 있다.",
+        "source": "NPR Politics",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+        "published": "2026-12-06 04:27 KST",
+        "stars": "★★★☆☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      },
+      {
+        "title_ko": "미 전투기 조종사, 호르무즈 해협 추락 후 구조",
+        "importance": 3,
+        "summary_ko": "조종사는 구조됐으며 트럼프 대통령은 그의 상태가 양호하다고 전했다.",
+        "source": "BBC US",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-06 04:04 KST",
+        "stars": "★★★☆☆",
+        "category": "us_politics",
+        "category_ko": "미국 정치"
+      }
+    ],
+    "world": [
+      {
+        "title_ko": "로마에서 팔레스타인 시위, 반반유대주의 법안에 반대",
+        "importance": 5,
+        "summary_ko": "1,000명 이상이 로마 거리에서 팔레스타인 깃발을 흔들며 이탈리아의 새로운 반반유대주의 법안을 반대했다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+        "published": "2026-12-06 06:44 KST",
+        "stars": "★★★★★",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "이란, 미·이스라엘 전쟁 속 국가 정체성 논의",
+        "importance": 4,
+        "summary_ko": "마크 라몬트 힐이 하미드 다바시 교수와 이란의 국가 통합과 미국‑이스라엘 전쟁에 대해 대화했다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+        "published": "2026-12-06 06:11 KST",
+        "stars": "★★★★☆",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "마이크 왈츠, 트럼프 백악관 대변인 역임",
+        "importance": 3,
+        "summary_ko": "전 유엔 대사가 트럼프 행정부의 새로운 대변인으로 임명되었다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+        "published": "2026-12-06 06:46 KST",
+        "stars": "★★★☆☆",
+        "category": "world",
+        "category_ko": "세계"
+      },
+      {
+        "title_ko": "알 마야딘 기자, 현장 총알에 맞아 생방송 중 부상",
+        "importance": 2,
+        "summary_ko": "알 마야딘의 기자 압바스 사바그가 헤즈볼라 시위 현장에서 고무탄에 맞아 생방송 중 부상을 입었다.",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+        "published": "2026-12-06 06:37 KST",
+        "stars": "★★☆☆☆",
+        "category": "world",
+        "category_ko": "세계"
+      }
+    ],
+    "finance": [
+      {
+        "title_ko": "OpenAI·Anthropic, 포스트양자 암호 전환 가속화",
+        "importance": 5,
+        "summary_ko": "두 기업은 2027년 상반기까지 포스트양자 암호 체제로 전환할 계획을 발표했다.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+        "published": "2026-12-06 04:33 KST",
+        "stars": "★★★★★",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "OpenAI·Anthropic, AI 보안 강화 위해 암호 취약점 신속 대응",
+        "importance": 4,
+        "summary_ko": "양사는 AI 모델이 인터넷 암호 체계를 공격하지 못하도록 보안 조치를 빠르게 시행한다는 입장을 밝혔다.",
+        "source": "The Guardian Business",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "published": "2026-12-06 04:15 KST",
+        "stars": "★★★★☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "영국 농가, 자연보호 지원금 축소 위기",
+        "importance": 3,
+        "summary_ko": "정부는 환경복원 계획이 뛰어난 농가에만 지원금을 지급하려는 방안을 검토 중이다.",
+        "source": "The Guardian Business",
+        "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+        "published": "2026-12-06 02:00 KST",
+        "stars": "★★★☆☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      },
+      {
+        "title_ko": "에릭 트럼프, 뉴욕 헤지펀드 ‘스페셜 상황’ 투자 참여",
+        "importance": 2,
+        "summary_ko": "에릭 트럼프는 American Ventures Global X와 함께 10억 달러 규모 펀드 운용을 목표로 한다.",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+        "published": "2026-12-06 00:37 KST",
+        "stars": "★★☆☆☆",
+        "category": "finance",
+        "category_ko": "금융 / 경제"
+      }
+    ],
+    "tech": [
+      {
+        "title_ko": "OpenAI·Anthropic, 미국 암호 경고 촉발한 취약점 발견",
+        "importance": 5,
+        "summary_ko": "두 회사는 보안 시스템의 취약점을 발견하고 이를 NSA에 보고했다.",
+        "source": "BBC Tech",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-06 05:56 KST",
+        "stars": "★★★★★",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "OpenAI·Anthropic, 암호 취약점 ‘즉각적 위협 아님’ 강조",
+        "importance": 4,
+        "summary_ko": "양사는 최근 연구에서 드러난 암호학적 취약점이 즉각적인 위험은 아니라고 밝혔다.",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "published": "2026-12-06 05:22 KST",
+        "stars": "★★★★☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "OpenAI·Anthropic, 인터넷 암호 체계 취약점 공개",
+        "importance": 4,
+        "summary_ko": "두 기업은 현재 암호 체계에 내재된 수학적 결함을 발견했으며, 이를 미국 정부에 즉시 알렸다.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "published": "2026-12-06 04:49 KST",
+        "stars": "★★★★☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      },
+      {
+        "title_ko": "포트나이트, ‘다음 시대’ 무한 모드 출시",
+        "importance": 3,
+        "summary_ko": "에픽게임즈는 승리한 전투에서 얻은 장비를 다음 매치에 그대로 사용할 수 있는 ‘포트나이트 인피니트’ 모드를 선보였다.",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+        "published": "2026-12-06 05:33 KST",
+        "stars": "★★★☆☆",
+        "category": "tech",
+        "category_ko": "테크 / IT"
+      }
+    ]
   },
-  "daily_summary": "오늘은 한국 연예인 비의 병원 방문으로 팬들의 건강 우려가 커졌으며, 게이츠 재단이 서울에 사무소를 열어 글로벌 보건 협력을 강화한다는 소식이 전해졌다. 동시에 AI 자동화 오류로 여성 직원들의 업무 부담이 늘어나고, 내년 2분기까지 새 축구협회장 선출이 예정돼 축구계에도 변화가 기대된다.",
+  "daily_summary": "오늘은 미국 군사 사형 집행과 트럼프 대통령의 사면 발표가 국제적인 주목을 받았다. AI와 암호 보안 분야에서는 OpenAI와 Anthropic이 공동으로 취약점을 공개하며 포스트양자 암호 전환을 앞당길 계획을 밝혔다. 한국에서는 고대 지도와 단양 동굴 관광이 화제였으며, 한국과 머쿠소르 간 자유무역협정 협상이 재개되었다. 로마에서 팔레스타인 시위가 대규모로 진행되는 등 세계 각지에서 정치·사회적 움직임이 활발했다.",
   "key_keywords": [
-    "Rain",
-    "AI"
+    "AI",
+    "포트 후드",
+    "트럼프"
   ],
   "analysis_provider": "groq",
   "analysis_status": "ai",
   "raw_counts": {
     "world": 24,
     "us_politics": 24,
-    "tech": 24,
-    "finance": 24,
-    "korea": 24
+    "tech": 21,
+    "finance": 23,
+    "korea": 14
   },
   "source_report": {
     "BBC World": {
       "status": "ok",
-      "articles": 25,
-      "elapsed_ms": 313
+      "articles": 15,
+      "elapsed_ms": 163
     },
     "Al Jazeera": {
       "status": "ok",
       "articles": 25,
-      "elapsed_ms": 213
+      "elapsed_ms": 134
     },
     "DW World": {
       "status": "ok",
-      "articles": 9,
-      "elapsed_ms": 78
+      "articles": 5,
+      "elapsed_ms": 44
     },
     "NPR Politics": {
       "status": "ok",
-      "articles": 7,
-      "elapsed_ms": 68
+      "articles": 6,
+      "elapsed_ms": 39
     },
     "BBC US": {
       "status": "ok",
-      "articles": 14,
-      "elapsed_ms": 350
+      "articles": 12,
+      "elapsed_ms": 151
     },
     "PBS NewsHour": {
       "status": "ok",
-      "articles": 20,
-      "elapsed_ms": 578
+      "articles": 10,
+      "elapsed_ms": 607
     },
     "BBC Tech": {
       "status": "ok",
-      "articles": 7,
-      "elapsed_ms": 82
+      "articles": 5,
+      "elapsed_ms": 50
     },
     "The Verge": {
       "status": "ok",
-      "articles": 10,
-      "elapsed_ms": 167
+      "articles": 8,
+      "elapsed_ms": 85
     },
     "TechCrunch": {
       "status": "ok",
-      "articles": 10,
-      "elapsed_ms": 142
+      "articles": 6,
+      "elapsed_ms": 121
     },
     "Ars Technica": {
       "status": "ok",
-      "articles": 12,
-      "elapsed_ms": 386
+      "articles": 2,
+      "elapsed_ms": 85
     },
     "BBC Business": {
       "status": "ok",
-      "articles": 14,
-      "elapsed_ms": 222
+      "articles": 4,
+      "elapsed_ms": 53
     },
     "Financial Times": {
       "status": "ok",
-      "articles": 11,
-      "elapsed_ms": 952
+      "articles": 8,
+      "elapsed_ms": 907
     },
     "The Guardian Business": {
-      "status": "error",
-      "articles": 0,
-      "error": "HTTPSConnectionPool(host='www.theguardian.com', port=443): Max retries exceeded with url: /uk/business/rss (Caused by NameResolutionError(\"HTTPSConnection(host=",
-      "elapsed_ms": 11068
+      "status": "ok",
+      "articles": 11,
+      "elapsed_ms": 104
     },
     "Yonhap English": {
       "status": "ok",
-      "articles": 11,
-      "elapsed_ms": 1694
+      "articles": 9,
+      "elapsed_ms": 88
     },
     "Korea Times": {
       "status": "ok",
-      "articles": 40,
-      "elapsed_ms": 382
+      "articles": 3,
+      "elapsed_ms": 72
     },
     "BBC Asia": {
       "status": "ok",
-      "articles": 4,
-      "elapsed_ms": 228
+      "articles": 2,
+      "elapsed_ms": 353
     }
   }
 }
