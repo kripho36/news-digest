@@ -38,7 +38,7 @@ function Article({ item, sourceOnly }) {
       <a className="story" href={url} target="_blank" rel="noopener noreferrer">
         <h3>{item.title_ko}</h3>
         <div className="byline">
-          <span>{item.source}</span>
+          <span>{item.koreaCoverage === "international" ? "외신이 본 한국 · " : item.koreaCoverage === "domestic" ? "국내 언론 · " : ""}{item.source}</span>
           <span>{item.published}</span>
           {!sourceOnly && rating > 0 && (
             <span className="rating" aria-label={`AI 중요도 5점 중 ${rating}점`}>
@@ -54,6 +54,7 @@ function Article({ item, sourceOnly }) {
 
 function Edition({ data }) {
   const [keyword, setKeyword] = useState("");
+  const [coverage, setCoverage] = useState("all");
   const sourceOnly = data.analysis_status === "source_only" || data.analysis_provider === "fallback";
   const provider = providers[data.analysis_provider];
   const keywords = sourceOnly ? [] : data.key_keywords || [];
@@ -69,7 +70,7 @@ function Edition({ data }) {
   return (
     <>
       <section className="intro" aria-labelledby="edition-title">
-        <Badge variant={sourceOnly ? "neutral" : "success"} label={sourceOnly ? "원문 제공" : (provider ? `AI 브리핑 · ${provider}` : "AI 브리핑")} />
+        <Badge variant={sourceOnly ? "neutral" : "success"} label={sourceOnly ? "원문 제공" : (data.summaryLabel || (provider ? `AI 브리핑 · ${provider}` : "AI 브리핑"))} />
         <h2 id="edition-title">{sourceOnly ? "RSS 원문 · 최신순" : "종합 요약"}</h2>
         <p>{sourceOnly
           ? "이번 판은 AI 요약을 생성하지 못해 분야별로 가장 최근에 발행된 원문 기사를 보여드립니다."
@@ -84,8 +85,12 @@ function Edition({ data }) {
         {groups.map(({ id, label, items }) =>
           <section key={id} aria-labelledby={`section-${id}`}>
             <Card padding={0} className="news-card">
-              <div className="section-head"><h2 id={`section-${id}`}>{label}</h2><span>{items.length}건</span></div>
-              <ul>{items.map((item, index) =>
+              <div className="section-head"><h2 id={`section-${id}`}>{label}</h2><span>{items.filter(a=>id!=="korea"||coverage==="all"||a.koreaCoverage===coverage).length}건</span></div>
+              {id==="korea" && data.internationalCount!==undefined && <nav className="keywords" aria-label="한국 보도 선택">
+                {[["all","전체"],["international","외신이 본 한국"],["domestic","국내 언론"]].map(([key,name])=><button key={key} aria-pressed={coverage===key} onClick={()=>setCoverage(key)}>{name} {items.filter(a=>key==="all"||a.koreaCoverage===key).length}</button>)}
+              </nav>}
+              {id==="korea" && coverage==="international" && !items.some(a=>a.koreaCoverage==="international") && <p>이번 판에는 새로 확인된 외신의 한국 보도가 없습니다.</p>}
+              <ul>{items.filter(a=>id!=="korea"||coverage==="all"||a.koreaCoverage===coverage).map((item, index) =>
                 <Article key={`${item.url}-${index}`} item={item} sourceOnly={sourceOnly} />)}</ul>
             </Card>
           </section>
@@ -97,12 +102,53 @@ function Edition({ data }) {
   );
 }
 
+const MORNING_URL = "https://news-english-notes.vercel.app/api/v1/articles";
+
+function publicEditions(catalog) {
+  const articles = new Map(catalog.articles.map(a => [a.id, a]));
+  return catalog.editions.filter(e => e.releaseAt).map(e => ({
+    date_label: e.date, generated_at: e.generated, daily_summary: e.summary,
+    summaryLabel: e.summaryLabel, internationalCount: e.internationalCount, key_keywords: e.keywords,
+    categories: Object.fromEntries(Object.entries(e.groups).map(([key, ids]) => [
+      key, ids.map(id => articles.get(id)).filter(Boolean).map(a => ({
+        url: a.url, title_ko: a.title, summary_ko: a.lead, source: a.source, published: a.published,
+        koreaCoverage: a.koreaCoverage,
+      })),
+    ])),
+  }));
+}
+
 function Reader() {
   const [edition, setEdition] = useState(null);
   const [dates, setDates] = useState([]);
   const [pending, setPending] = useState("");
   const [error, setError] = useState("");
   const request = useRef(null);
+  const [daily, setDaily] = useState([]);
+  const [pinned, setPinned] = useState(false);
+  const datesAvailable = [...new Set([...dates, ...daily.map(e=>e.date_label)])].sort().reverse();
+  const latestDaily = daily[0];
+  const shown = !pinned && latestDaily && (!edition || latestDaily.date_label >= edition.date_label) ? latestDaily : edition;
+  useEffect(() => {
+    const ctl = new AbortController();
+    async function refresh() {
+      if (document.hidden) return;
+      try {
+        const fresh = publicEditions(await readJSON(MORNING_URL, ctl.signal));
+        if (!ctl.signal.aborted) setDaily(fresh);
+      } catch { /* 기존 아카이브와 직전 응답을 계속 표시한다. */ }
+    }
+    refresh();
+    let timer;
+    function nextMorning() {
+      const day=86400000;
+      timer=setTimeout(()=>{refresh();nextMorning();},(22*3600000-Date.now()%day+day)%day+500);
+    }
+    nextMorning();
+    const retry=setInterval(()=>{if(new Date().getUTCHours()===22)refresh();},60000);
+    window.addEventListener("focus", refresh);
+    return ()=>{ctl.abort();clearTimeout(timer);clearInterval(retry);window.removeEventListener("focus", refresh);};
+  }, []);
   useEffect(() => {
     const controller = new AbortController();
     request.current = controller;
@@ -122,7 +168,10 @@ function Reader() {
   async function selectDate(date) {
     request.current?.abort();
     setError("");
-    if (date === edition.date_label) {
+    setPinned(date !== datesAvailable[0]);
+    const current = daily.find(e => e.date_label === date);
+    if (current) { setEdition(current); setPending(""); return; }
+    if (date === edition?.date_label) {
       setPending("");
       return;
     }
@@ -146,18 +195,18 @@ function Reader() {
         <h1>글로벌 뉴스 다이제스트</h1>
         <div className="reader-tools"><a href="notes/">뉴스 영어 노트</a>
         <a href="english-writing.html">확장 사용법</a>
-        {edition && <label className="archive">발행일
-          <select value={pending || edition.date_label} onChange={e => selectDate(e.target.value)}>
-            {dates.map(date => <option value={date} key={date}>{dateFormatter.format(new Date(date))}</option>)}
+        {shown && <label className="archive">발행일
+          <select value={pending || shown.date_label} onChange={e => selectDate(e.target.value)}>
+            {datesAvailable.map(date => <option value={date} key={date}>{dateFormatter.format(new Date(date))}</option>)}
           </select>
         </label>}</div>
       </div></header>
       <main>
-        {error && <p className="notice" role="alert">{error}</p>}
+        {error && (pinned || !shown) && <p className="notice" role="alert">{error}</p>}
         {pending && <p role="status">선택한 날짜를 불러오는 중입니다…</p>}
-        {edition ? <>
-          <p className="dateline">{edition.generated_at} 발행</p>
-          <Edition key={edition.date_label} data={edition} />
+        {shown ? <>
+          <p className="dateline">{shown.generated_at} 발행</p>
+          <Edition key={shown.date_label} data={shown} />
         </> : !error && <p role="status">뉴스를 불러오는 중입니다…</p>}
       </main>
     </>

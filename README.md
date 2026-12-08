@@ -1,5 +1,7 @@
 # 글로벌 뉴스 다이제스트
 
+정식 사이트는 매일 한국 시간 오전 7시부터 당일 국제 뉴스와 ‘외신이 본 한국’을 공개한다. 오전 6시 6분부터 준비하며 지연 시 다시 시도한다. [정식 뉴스 화면](https://kripho36.github.io/news-digest/)과 [영어 노트](https://news-english-notes.vercel.app/)에는 같은 판이 표시된다. [자동 발행 기록](https://github.com/kripho36/news-digest/actions/workflows/morning-briefing.yml)
+
 Reuters, BBC, AP, Bloomberg, Yonhap 등에서 뉴스를 수집하고  
 Claude AI가 한국어로 분석 · 요약 · 중요도 평가를 해주는 웹 앱입니다.
 

@@ -113,6 +113,6 @@ def collect(now, seen):
             if group in ("external","domestic"): row["koreaCoverage"]="international" if group=="external" else "domestic"
             chosen.append(row);seen.update((key,titlekey));supplied[row["source"]]+=1
             if sum(supplied.values())>=3: break
-    if not chosen or any(not any(a["group"]==g for a in chosen) for g in SECTIONS):
+    if not any(a["group"]=="korea" for a in chosen) or len({a["group"] for a in chosen}) < 2:
         raise RuntimeError("새 판을 구성할 기사 부족. 이전 판을 보존합니다.")
     return chosen

@@ -56,7 +56,7 @@ def prepare(path, now):
         row.update(title=title,lead=lead,format="brief",importance=None)
     scheduled=now.replace(hour=7,minute=0,second=0,microsecond=0)
     ready=max(scheduled,datetime.now(KST))
-    lead_rows=[next(a for a in rows if a["id"]==groups[g][0]) for g in ("korea","world","finance")]
+    lead_rows=[next(a for a in rows if a["id"]==groups[g][0]) for g in ("korea","world","finance","us_politics","tech") if groups[g]][:3]
     summary=" ".join(f"{a['lead'] or a['title']}".rstrip(".!?。") + "." for a in lead_rows)
     edition=dict(date=day,releaseAt=ready.isoformat(timespec="seconds"),preparedAt=now.isoformat(timespec="seconds"),
                  generated=ready.strftime("%Y년 %m월 %d일 %H:%M KST"),summary=summary,summaryLabel=mode,
