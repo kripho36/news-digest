@@ -1,1 +1,273 @@
-{"schemaVersion":1,"editions":[],"articles":[]}
+{
+  "schemaVersion": 1,
+  "editions": [
+    {
+      "date": "2026-12-08",
+      "releaseAt": "2026-12-08T21:54:32+09:00",
+      "preparedAt": "2026-12-08T21:50:08+09:00",
+      "generated": "2026년 12월 08일 21:54 KST",
+      "summary": "뉴진스의 레코딩 레이블 아도에 따르면, 원래 5명이었던 그룹 중 2명만이 새 앨범을 발표하게 된다. 독일의 사axon-안하트 주에서 오른쪽 정당인 아FD가 처음으로 지역 정부를 구성했다. 국가 규제 기관 Ofcom이 패키지 배달에 대한 고객들의 어려움을 지적했다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-8a76bc5b86234601ce84c7b6",
+          "news-94f0547ee19363dd67cb3a48",
+          "news-c7a4483b99ce8bc5efda96ee",
+          "news-2e7069b8200598e200524045",
+          "news-09452d693dd1ebe7cf20bab5"
+        ],
+        "us_politics": [
+          "news-fe05e564a4a6792f667bfa25",
+          "news-dda45075cbb8b8c8af015453",
+          "news-55a94e00ab9faafef4e95bc4"
+        ],
+        "world": [
+          "news-629cc0fbac43f2b81e9da1c3",
+          "news-7a846bb8d0489e4bd5c31ad2",
+          "news-2bd62ba1fdbfab4357d7eb43"
+        ],
+        "finance": [
+          "news-0b23b8eaa338adf8c2cfe17b",
+          "news-dacd36bf7e090fbd3bb514f9",
+          "news-256a9fb526156fea82167ac0"
+        ],
+        "tech": [
+          "news-f3390a22c7a31e0d2812f66f",
+          "news-7a8e80f9dd8f9cf6d2e7bfdb",
+          "news-0b95ab455e0ffb4c6c2465cf"
+        ]
+      },
+      "internationalCount": 2
+    }
+  ],
+  "articles": [
+    {
+      "id": "news-8a76bc5b86234601ce84c7b6",
+      "source": "BBC Asia",
+      "url": "https://www.bbc.com/news/articles/cmq5vpdw4ne9o",
+      "originalTitle": "NewJeans to return as duo after bruising battle with record label",
+      "published": "2026-12-08 18:07 KST",
+      "date": "2026-12-08",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "뉴진스, 레코딩 레이블과의 갈등 후 2인조로 복귀",
+      "lead": "뉴진스의 레코딩 레이블 아도에 따르면, 원래 5명이었던 그룹 중 2명만이 새 앨범을 발표하게 된다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-94f0547ee19363dd67cb3a48",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "originalTitle": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "published": "2026-12-08 13:47 KST",
+      "date": "2026-12-08",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "한국 은행, 고객의 기대에 못 미쳐 무료 연말 캘린더 부족",
+      "lead": "한국의 은행 지점들이 고객이 운이 좋을 것으로 믿는 무료 새해 캘린더를 모두 배분한 후, 그 부족을 알리기 위해 사과 메시지를 문 앞에 붙이고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c7a4483b99ce8bc5efda96ee",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261208/foreign-ministry-receives-complaint-over-interior-minister-nominees-racial-remarks-about-singapore",
+      "originalTitle": "Foreign ministry receives complaint over interior minister nominee's racial remarks about Singapore",
+      "published": "2026-12-08 21:47 KST",
+      "date": "2026-12-08",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "외교부, 내무부 후보자 한준호의 싱가포르 관련 인종적 발언에 대한 불만 제기 받음",
+      "lead": "외교부는 내무부 후보자 한준호가 싱가포르의 인종 공동체를 비판한 발언을 한 사안에 대해 국제 미디어의 보도를 받은 후, 관련 불만을 접수했다고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2e7069b8200598e200524045",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261208/hyundai-card-hit-by-data-leak-affecting-some-800000-merchants",
+      "originalTitle": "Hyundai Card hit by data leak affecting some 800,000 merchants",
+      "published": "2026-12-08 21:47 KST",
+      "date": "2026-12-08",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "현대카드, 8만 명 상점 주인의 개인정보 유출 사고 발생",
+      "lead": "현대카드는 일부 8만 명 상점 주인의 개인정보가 유출된 사고를 확인하고 관련 기관에 보고했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-09452d693dd1ebe7cf20bab5",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261208010400315",
+      "originalTitle": "S Korea, Poland sign MOU on mutual military logistics support",
+      "published": "2026-12-08 18:40 KST",
+      "date": "2026-12-08",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국·폴란드, 상호 군사물류 지원에 MOU 체결",
+      "lead": "한국과 폴란드가 상호 군사물류 지원에 관한 협의서(MOU)를 체결했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-fe05e564a4a6792f667bfa25",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "originalTitle": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
+      "published": "2026-12-08 21:15 KST",
+      "date": "2026-12-08",
+      "section": "미국 정치",
+      "title": "최고법원, 아리조나州의 투표 제한 조치에 대해 검토",
+      "lead": "최고법원이 아리조나州가 지지한 투표 제한 조치를 검토할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-dda45075cbb8b8c8af015453",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/democrats-midterms-track-record",
+      "originalTitle": "Democrats, don’t overplay your hand | Charles M Blow",
+      "published": "2026-12-08 21:00 KST",
+      "date": "2026-12-08",
+      "section": "미국 정치",
+      "title": "민주당, 손을 너무 크게 벌리지 마라",
+      "lead": "미국이 민주당에게 주는 것은 명확한 지침이 아니라 명령이 아니었다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-55a94e00ab9faafef4e95bc4",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+      "originalTitle": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+      "published": "2026-12-08 20:57 KST",
+      "date": "2026-12-08",
+      "section": "미국 정치",
+      "title": "스코트스 루트, 아리조나 투표법 두 조항에 대한 사건 심리. 트럼프 아르치 예산, 틱톡 해결금에서 출처",
+      "lead": "스코트스 루트는 아리조나 투표법의 두 조항에 대한 사건을 심리할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-629cc0fbac43f2b81e9da1c3",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cj5y177legd0o",
+      "originalTitle": "Far right takes power in German state for first time since World War Two",
+      "published": "2026-12-08 21:47 KST",
+      "date": "2026-12-08",
+      "section": "세계",
+      "title": "독재적 오른쪽 정당, 2차 세계대전 이후 처음으로 독일 주에서 정부를 구성",
+      "lead": "독일의 사axon-안하트 주에서 오른쪽 정당인 아FD가 처음으로 지역 정부를 구성했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7a846bb8d0489e4bd5c31ad2",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cm36grdj5wd5o",
+      "originalTitle": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "published": "2026-12-08 21:34 KST",
+      "date": "2026-12-08",
+      "section": "세계",
+      "title": "뉴욕에서 씨아이 씨의 살해 사건에 대한 청소년 혐의자들에 대해 살인 혐의가 제기됨",
+      "lead": "리앙, 치프이자 중국 이민자였던 남성은 근무 후 집으로 돌아가는 길에 지하철에서 공격을 받았다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2bd62ba1fdbfab4357d7eb43",
+      "source": "DW",
+      "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Australian police charge accountant with spying for China",
+      "published": "2026-12-08 19:45 KST",
+      "date": "2026-12-08",
+      "section": "세계",
+      "title": "오스트레일리아 경찰, 중국 정보국을 위한 스파이로 지목된 회계사 구속",
+      "lead": "시드니의 남성이 중국 정보국을 위한 스파이로 지목되어 체포됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-0b23b8eaa338adf8c2cfe17b",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cwrkgp42n6rpo",
+      "originalTitle": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "published": "2026-12-08 21:22 KST",
+      "date": "2026-12-08",
+      "section": "금융 / 경제",
+      "title": "패키지 배달 기업, 더 엄격한 규제에 직면할 수 있다",
+      "lead": "국가 규제 기관 Ofcom이 패키지 배달에 대한 고객들의 어려움을 지적했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-dacd36bf7e090fbd3bb514f9",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/ckn90q9y3geyo",
+      "originalTitle": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "published": "2026-12-08 20:35 KST",
+      "date": "2026-12-08",
+      "section": "금융 / 경제",
+      "title": "울워드스와 오스트레일리아 포스트, 의심되는 사이버 공격에 시달려",
+      "lead": "오스트레일리아의 우체국이 500만 명 이상의 사용자 데이터가 침해된 사이버 공격을 확인했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-256a9fb526156fea82167ac0",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "originalTitle": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "published": "2026-12-08 03:08 KST",
+      "date": "2026-12-08",
+      "section": "금융 / 경제",
+      "title": "테슬라, 스페이스엑스, 머지 논의 종료",
+      "lead": "테슬라와 스페이스엑스는 가치 평가 문제로 합병 논의를 중단했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f3390a22c7a31e0d2812f66f",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+      "originalTitle": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "published": "2026-12-08 21:00 KST",
+      "date": "2026-12-08",
+      "section": "테크 / IT",
+      "title": "AI가 관계를 끊는 데 도움을 주고도 부부를 떨어뜨리는 데 기여하고 있다",
+      "lead": "사람들이 챗봇에게 관계 조언을 요청할수록 LLM이 부부 간 갈등을 유발하고 있다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7a8e80f9dd8f9cf6d2e7bfdb",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20",
+      "originalTitle": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+      "published": "2026-12-08 21:00 KST",
+      "date": "2026-12-08",
+      "section": "테크 / IT",
+      "title": "니콘 위이, 20주년을 맞아 '마법 같은 순간'을 되새김",
+      "lead": "니콘 위이가 20주년을 맞이하며, 사용자들이 그가 특별했던 이유를 되새기고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-0b95ab455e0ffb4c6c2465cf",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/cqpv9xw7dg8zo",
+      "originalTitle": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "published": "2026-12-08 19:17 KST",
+      "date": "2026-12-08",
+      "section": "테크 / IT",
+      "title": "엔비디아, 중국과 '비공개' 협약 체결한 것으로 최고 변호사 주장",
+      "lead": "엔비디아의 일반법무사 티머 테터가 회사가 이스라엘 기업을 인수한 당시의 조건에 대해 언급했다.",
+      "format": "brief",
+      "importance": null
+    }
+  ]
+}
