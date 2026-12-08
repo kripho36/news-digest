@@ -5,10 +5,16 @@ from pathlib import Path
 from unittest.mock import patch
 
 from collect_news import KST, korean_subject, canonical
-from publish import prepare
+from publish import prepare, copy_matches
 
 
 class MorningTests(unittest.TestCase):
+    def test_source_numbers_and_names(self):
+        self.assertTrue(copy_matches("800,000 merchants","가맹점주 약 80만 명"))
+        self.assertFalse(copy_matches("800,000 merchants","가맹점주 약 8만 명"))
+        self.assertFalse(copy_matches("Nintendo Wii at 20","니콘 위이 20주년"))
+        self.assertTrue(copy_matches("Nintendo Wii at 20","닌텐도 Wii 20주년"))
+
     def test_coverage(self):
         self.assertTrue(korean_subject("South Korea's central bank raises rates","","","external"))
         self.assertTrue(korean_subject("Samsung workers reach deal","","","external"))
