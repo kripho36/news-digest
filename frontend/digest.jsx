@@ -131,11 +131,12 @@ function Reader() {
   const shown = !pinned && latestDaily && (!edition || latestDaily.date_label >= edition.date_label) ? latestDaily : edition;
   useEffect(() => {
     const ctl = new AbortController();
+    let latestDate="";
     async function refresh() {
       if (document.hidden) return;
       try {
         const fresh = publicEditions(await readJSON(MORNING_URL, ctl.signal));
-        if (!ctl.signal.aborted) setDaily(fresh);
+        if (!ctl.signal.aborted) { latestDate=fresh[0]?.date_label||"";setDaily(fresh); }
       } catch { /* 기존 아카이브와 직전 응답을 계속 표시한다. */ }
     }
     refresh();
@@ -145,7 +146,7 @@ function Reader() {
       timer=setTimeout(()=>{refresh();nextMorning();},(22*3600000-Date.now()%day+day)%day+500);
     }
     nextMorning();
-    const retry=setInterval(()=>{if(new Date().getUTCHours()===22)refresh();},60000);
+    const retry=setInterval(()=>{if(latestDate<new Date(Date.now()+2*3600000).toISOString().slice(0,10))refresh();},60000);
     window.addEventListener("focus", refresh);
     return ()=>{ctl.abort();clearTimeout(timer);clearInterval(retry);window.removeEventListener("focus", refresh);};
   }, []);
