@@ -17,7 +17,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: write
-      models: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,18 +24,19 @@ jobs:
       - name: 오늘 판 필요 여부
         id: check
         run: echo "needed=$(python3 morning/publish.py --needed)" >> "$GITHUB_OUTPUT"
-      - name: 번역 예비 모델 준비
+      - name: 번역 실행 환경 준비
         if: steps.check.outputs.needed == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: 번역 도구 설치
         if: steps.check.outputs.needed == 'true'
-        run: python -m pip install --disable-pip-version-check ctranslate2==4.6.1 sentencepiece==0.2.1 huggingface-hub==0.36.0
+        run: |
+          python -m pip install --disable-pip-version-check --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
+          python -m pip install --disable-pip-version-check transformers==4.53.3 sentencepiece==0.2.1 huggingface-hub==0.36.0 sacremoses==0.1.1
       - name: 기사 수집 및 한국어 브리핑 작성
         if: steps.check.outputs.needed == 'true'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HF_HUB_DISABLE_XET: '1'
         run: python morning/publish.py
       - name: 검증 완료된 판 공개 준비
