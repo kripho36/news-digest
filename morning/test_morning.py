@@ -15,6 +15,7 @@ class MorningTests(unittest.TestCase):
         self.assertFalse(korean_subject("North Korea seeks new ships","A Seoul analyst commented","","external"))
         self.assertFalse(korean_subject("Indonesia quake","Residents were evacuated","","external"))
         self.assertFalse(korean_subject("Japan votes","SEOUL, Dec. 8 (Yonhap) -- Japanese voters cast ballots.","","domestic"))
+        self.assertFalse(korean_subject("India wants to be a chip powerhouse","India hopes to compete with South Korea.","","external"))
         self.assertFalse(canonical("https://example.com/"))
         self.assertEqual(canonical("https://www.bbc.co.uk/news/articles/a?utm_source=r"),"https://www.bbc.com/news/articles/a")
 

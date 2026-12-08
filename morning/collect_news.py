@@ -18,7 +18,8 @@ FEEDS = {
     "external": [
         ("The Guardian","https://www.theguardian.com/world/south-korea/rss"),
         ("BBC Asia","https://feeds.bbci.co.uk/news/world/asia/rss.xml"),
-        ("BBC News 코리아","https://feeds.bbci.co.uk/korean/rss.xml"),
+        ("SCMP","https://www.scmp.com/rss/4/feed"),
+        ("CNA","https://www.channelnewsasia.com/rssfeeds/8395986"),
         ("Al Jazeera","https://www.aljazeera.com/xml/rss/all.xml")],
     "domestic":[("연합뉴스","https://en.yna.co.kr/RSS/news.xml"),("Korea Times","https://www.koreatimes.co.kr/www/rss/rss.xml")],
     "us_politics":[("NPR Politics","https://feeds.npr.org/1014/rss.xml"),("The Guardian","https://www.theguardian.com/us-news/us-politics/rss")],
@@ -26,7 +27,7 @@ FEEDS = {
     "finance":[("BBC Business","https://feeds.bbci.co.uk/news/business/rss.xml"),("The Guardian","https://www.theguardian.com/business/rss")],
     "tech":[("BBC Tech","https://feeds.bbci.co.uk/news/technology/rss.xml"),("The Guardian","https://www.theguardian.com/technology/rss")],
 }
-HOSTS = {"bbc.co.uk","bbc.com","theguardian.com","yonhapnews.co.kr","yna.co.kr","koreatimes.co.kr","aljazeera.com","npr.org","dw.com"}
+HOSTS = {"bbc.co.uk","bbc.com","theguardian.com","yonhapnews.co.kr","yna.co.kr","koreatimes.co.kr","aljazeera.com","npr.org","dw.com","scmp.com","channelnewsasia.com"}
 SOUTH = re.compile(r"\b(?:south korea(?:n|ns)?|s\.\s*korea(?:n)?|seoul|busan|jeju|incheon|lee jae[- ]myung|samsung|sk hynix|hyundai|k[- ]pop|newjeans|bts)\b|대한민국|한국|서울|부산|제주|이재명|뉴진스|삼성전자", re.I)
 NORTH = re.compile(r"\bnorth korea|\bpyongyang|\bkim jong|\bdprk|평양|북한|김정은", re.I)
 KOREA = re.compile(r"\bkorea(?:n|ns)?\b", re.I)
@@ -58,7 +59,9 @@ def korean_subject(title, description, url, group):
     lead=re.sub(r"^\s*(?:\([^)]*\)\s*)?SEOUL,\s*(?:[A-Z][a-z]+\.?\s+\d+\s*)?\([^)]*\)\s*[-–]*\s*", "",description,flags=re.I)
     if group=="domestic":
         return "/southkorea/" in url or bool(SOUTH.search(lead[:150]))
-    return bool(SOUTH.search(lead[:160])) and not NORTH.search(lead[:80])
+    # 외신의 세계·아시아 종합 피드에는 한국을 단순 비교 대상으로 언급한 기사도 있다.
+    # 제목에 한국 단서가 없으면 소개 첫머리에 한국 주체가 직접 등장해야 한다.
+    return bool(re.match(r"^(?:(?:in|across|from|as|for|the|on)\s+){0,2}(?:south korea|seoul|samsung|hyundai|newjeans)\b",lead,re.I))
 
 
 def load_feed(spec, now):
@@ -104,7 +107,7 @@ def collect(now, seen):
         supplied=Counter()
         for row in fresh:
             key=row["id"]; titlekey=re.sub(r"\W+","",row["originalTitle"].casefold())
-            if key in seen or titlekey in seen or supplied[row["source"]]>=2: continue
+            if key in seen or titlekey in seen or supplied[row["source"]]>=(1 if group=="external" else 2): continue
             section="korea" if group in ("external","domestic") else group
             row.update(section=SECTIONS[section],group=section)
             if group in ("external","domestic"): row["koreaCoverage"]="international" if group=="external" else "domestic"
