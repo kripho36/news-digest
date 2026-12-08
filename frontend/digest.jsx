@@ -144,7 +144,8 @@ function Reader() {
     <>
       <header><div className="masthead">
         <h1>글로벌 뉴스 다이제스트</h1>
-        <div className="reader-tools"><a href="english-writing.html">영어 작문</a>
+        <div className="reader-tools"><a href="notes/">뉴스 영어 노트</a>
+        <a href="english-writing.html">확장 사용법</a>
         {edition && <label className="archive">발행일
           <select value={pending || edition.date_label} onChange={e => selectDate(e.target.value)}>
             {dates.map(date => <option value={date} key={date}>{dateFormatter.format(new Date(date))}</option>)}
