@@ -2,10 +2,17 @@ name: 아침 7시 국제 뉴스 브리핑
 on:
   workflow_dispatch:
   schedule:
-    # UTC. 06:06, 06:39 KST 준비 · 07:13, 08:23 KST 누락 시 재시도
-    - cron: '6,39 21 * * *'
-    - cron: '13 22 * * *'
-    - cron: '23 23 * * *'
+    # 한국 시간 기준으로 미리 준비하고, 새 판이 없는 경우에만 재시도한다.
+    - cron: '37 5 * * *'
+      timezone: Asia/Seoul
+    - cron: '6,39 6 * * *'
+      timezone: Asia/Seoul
+    - cron: '13 7 * * *'
+      timezone: Asia/Seoul
+    - cron: '23 8 * * *'
+      timezone: Asia/Seoul
+    - cron: '17 10 * * *'
+      timezone: Asia/Seoul
 permissions:
   contents: read
 concurrency:

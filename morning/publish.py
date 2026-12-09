@@ -15,7 +15,10 @@ CATALOG=Path(__file__).with_name("catalog.json")
 # 큰 수의 자릿수와 자주 오역되는 이름을 발행 직전에 원문과 대조한다.
 NUMBER = re.compile(r"(?<![A-Za-z0-9])([0-9]+(?:,[0-9]{3})*(?:\.[0-9]+)?)\s*(billion|million|thousand|억|만|천)?", re.I)
 SCALE = {"thousand":1000, "million":1000000, "billion":1000000000, "천":1000, "만":10000, "억":100000000}
-NAMES = {"nintendo":("닌텐도","nintendo"),"wii":("위","wii"),"saxony-anhalt":("작센안할트","saxony-anhalt"),
+NAMES = {"australia":("호주","오스트레일리아","australia"),"australian":("호주","오스트레일리아","australian"),
+         "anthropic":("앤트로픽","안트로픽","anthropic"),"senate":("상원","senate"),
+         "hezbollah":("헤즈볼라","hezbollah"),"woolworths":("울워스","woolworths"),
+         "nintendo":("닌텐도","nintendo"),"wii":("위","wii"),"saxony-anhalt":("작센안할트","saxony-anhalt"),
          "ador":("어도어","ador"),"nvidia":("엔비디아","nvidia")}
 
 
@@ -25,6 +28,8 @@ def numbers(sentence):
 
 
 def copy_matches(source, rendered):
+    if re.search(r"[가-힣][a-z]{3,}",rendered):
+        return False
     required = {n for n in numbers(source) if n >= 10}
     if not required.issubset(numbers(rendered)):
         return False
@@ -60,7 +65,7 @@ def translate_copy(rows):
             if valid:
                 # 소개는 원문의 일부만 요약할 수 있지만 숫자를 새로 만들어서는 안 된다.
                 source_values=numbers(source["headline"]+" "+source["description"])
-                if any(n>=10 and n not in source_values for n in numbers(lead)):
+                if re.search(r"[가-힣][a-z]{3,}",lead) or any(n>=10 and n not in source_values for n in numbers(lead)):
                     lead=""
                 result.append((title,lead if row["excerpt"] else ""))
                 break

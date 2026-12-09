@@ -15,6 +15,11 @@ class MorningTests(unittest.TestCase):
         self.assertFalse(copy_matches("Nintendo Wii at 20","니콘 위이 20주년"))
         self.assertTrue(copy_matches("Nintendo Wii at 20","닌텐도 Wii 20주년"))
 
+    def test_country_and_partial_transliteration(self):
+        self.assertFalse(copy_matches("Australia's biggest supermarket", "오스트리아 최대 슈퍼마켓"))
+        self.assertTrue(copy_matches("Australia's biggest supermarket", "호주 최대 슈퍼마켓"))
+        self.assertFalse(copy_matches("Senate rejects motion", "스enate, 안건 부결"))
+
     def test_coverage(self):
         self.assertTrue(korean_subject("South Korea's central bank raises rates","","","external"))
         self.assertTrue(korean_subject("Samsung workers reach deal","","","external"))
