@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-11",
+      "releaseAt": "2026-12-11T07:00:00+09:00",
+      "preparedAt": "2026-12-11T00:26:45+09:00",
+      "generated": "2026년 12월 11일 07:00 KST",
+      "summary": "한국 국회의회에서 최고법원장 조희덕이 무력행사 사건과 관련해 불복을 받는 사건이 발생했다. 덴마크의 커미디언 라스무스 월브리지가 문서화 프로그램의 주인공이라고 알려졌지만, 그는 사실상 허구의 프로그램에 가담한 것으로 밝혀졌다. 가트윅 공항의 최고경영자(CEO)는 이 투자가 공항 역사상 가장 큰 투자임을 밝혔다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-594d925be95afe45389b8e10",
+          "news-ccccd7b77dec9d499e44cd43",
+          "news-ea489294c07bf3e158bbf525"
+        ],
+        "us_politics": [
+          "news-abcca09d19ff02100962531b",
+          "news-ba0461325f4d693e90320ba4",
+          "news-7de975bf56cd3cbfa16b87d6"
+        ],
+        "world": [
+          "news-4f90cdfae2f208b565796c54",
+          "news-28e526fb01f9f9326d891982",
+          "news-eff36cf6d5c1540dc5dd2fe5"
+        ],
+        "finance": [
+          "news-1332f342c4842c5f55d86d74",
+          "news-4304304d0653d09bd913a31f",
+          "news-adbb1f22f9a3e9bcd429b9d1"
+        ],
+        "tech": [
+          "news-48aa7ecb9a5f7f97eb4eb042",
+          "news-ff4bfdab0093ca67f3561916",
+          "news-d25ad06abd0cd42b69556ba0"
+        ]
+      },
+      "internationalCount": 1
+    },
+    {
       "date": "2026-12-10",
       "releaseAt": "2026-12-10T18:05:24+09:00",
       "preparedAt": "2026-12-10T18:00:41+09:00",
@@ -783,6 +821,204 @@
       "section": "테크 / IT",
       "title": "인스타그램과 틱톡 사용자 수 증가, 오스트레일리아 소셜미디어 금지 이후",
       "lead": "아이들이 더 많은 플랫폼을 사용하고 있는 것으로 조사됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-594d925be95afe45389b8e10",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+      "originalTitle": "South Korea parliament votes to impeach Supreme Court chief justice",
+      "published": "2026-12-10 21:31 KST",
+      "date": "2026-12-10",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "한국 국회의회에서 최고법원장 임명에 대한 불복 투표",
+      "lead": "한국 국회의회에서 최고법원장 조희덕이 무력행사 사건과 관련해 불복을 받는 사건이 발생했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ccccd7b77dec9d499e44cd43",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261210012100315",
+      "originalTitle": "N. Korea says nuclear status 'will remain unchanged forever'",
+      "published": "2026-12-10 21:13 KST",
+      "date": "2026-12-10",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "북한, 핵 상태 '영구적으로 변하지 않겠다' 밝힘",
+      "lead": "북한이 핵 상태가 영구적으로 변하지 않겠다고 밝혔다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ea489294c07bf3e158bbf525",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261210009953315",
+      "originalTitle": "(3rd LD) N. Korea fires multiple short-range ballistic missiles ahead of G20 meeting",
+      "published": "2026-12-10 19:29 KST",
+      "date": "2026-12-10",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "북한, G20 회의 전 단거리 발사체 여러 발 발사",
+      "lead": "북한이 G20 회의 전 단거리 발사체 여러 발을 발사했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-abcca09d19ff02100962531b",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "originalTitle": "Trump says US will extend trade truce with China – US politics live",
+      "published": "2026-12-11 00:08 KST",
+      "date": "2026-12-11",
+      "section": "미국 정치",
+      "title": "트럼프",
+      "lead": "트럼프 대통령이 중국과의 무역 조약 연장 가능성을 밝혔다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ba0461325f4d693e90320ba4",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+      "originalTitle": "How Nvidia has tried to influence congressional regulation",
+      "published": "2026-12-10 23:13 KST",
+      "date": "2026-12-10",
+      "section": "미국 정치",
+      "title": "원문 제목 · How Nvidia has tried to influence congressional regulation",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7de975bf56cd3cbfa16b87d6",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+      "originalTitle": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+      "published": "2026-12-10 22:30 KST",
+      "date": "2026-12-10",
+      "section": "미국 정치",
+      "title": "트럼프 행정부, 캘리포니아 해안 위원회에 재정 지원 중단",
+      "lead": "트럼프 행정부는 캘리포니아 해안 규제 기관에 재정 지원을 중단했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4f90cdfae2f208b565796c54",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c59vw2yyp737o",
+      "originalTitle": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "published": "2026-12-11 00:21 KST",
+      "date": "2026-12-11",
+      "section": "세계",
+      "title": "실제 트루먼 쇼 주인공 주장, TV 허구 프로그램으로 실망과 부끄러움 겪음",
+      "lead": "덴마크의 커미디언 라스무스 월브리지가 문서화 프로그램의 주인공이라고 알려졌지만, 그는 사실상 허구의 프로그램에 가담한 것으로 밝혀졌다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-28e526fb01f9f9326d891982",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c3y0x45nk08ro",
+      "originalTitle": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "published": "2026-12-10 23:49 KST",
+      "date": "2026-12-10",
+      "section": "세계",
+      "title": "뉴욕시장, 지하철 폭력 사건 후 지연된 반응에 사과",
+      "lead": "뉴욕시장이 중국 요리사의 사망에 대해 지연된 반응을 인정했다고 공동으로 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-eff36cf6d5c1540dc5dd2fe5",
+      "source": "DW",
+      "url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Can India's rare earth industry challenge China's dominance?",
+      "published": "2026-12-10 23:10 KST",
+      "date": "2026-12-10",
+      "section": "세계",
+      "title": "인도, 중국의 독점에 도전할 수 있을까?",
+      "lead": "인도는 ред 티어 자원을 보유하고 있지만 중국의 가공 능력에 부족함을 인식하며 해외 파트너십을 구축하고 국내에서 레드 티어 개발을 추진하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1332f342c4842c5f55d86d74",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/ckp80rv1rr14o",
+      "originalTitle": "Gatwick Airport announces £7bn investment",
+      "published": "2026-12-10 23:54 KST",
+      "date": "2026-12-10",
+      "section": "금융 / 경제",
+      "title": "가트윅 공항, 70억 파운드 투자 발표",
+      "lead": "가트윅 공항의 최고경영자(CEO)는 이 투자가 공항 역사상 가장 큰 투자임을 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4304304d0653d09bd913a31f",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cwy8lx3pg4k2o",
+      "originalTitle": "US inflation steady at 3.7% - here's what is happening with prices",
+      "published": "2026-12-10 23:37 KST",
+      "date": "2026-12-10",
+      "section": "금융 / 경제",
+      "title": "미국 인플레이션 3.7% 유지, 가격 변동 현황",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-adbb1f22f9a3e9bcd429b9d1",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "originalTitle": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "published": "2026-12-10 07:49 KST",
+      "date": "2026-12-10",
+      "section": "금융 / 경제",
+      "title": "미국 연준, 인플레이션 억제를 위해 연이틀에 이자율 인상 결정",
+      "lead": "미국 연준은 인플레이션 억제를 위해 연이틀에 이자율을 0.25포인트 인상했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-48aa7ecb9a5f7f97eb4eb042",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
+      "originalTitle": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+      "published": "2026-12-10 23:00 KST",
+      "date": "2026-12-10",
+      "section": "테크 / IT",
+      "title": "아우스트리아에서 수백만 명의 개인정보 유출, 개인이 소송할 수 있을까?",
+      "lead": "아우스트리아에서 수백만 명의 개인정보가 유출된 가운데, 피해자가 어떤 법적 구제를 받을 수 있는지에 대한 질문이 제기되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ff4bfdab0093ca67f3561916",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/c8lydr5k9wryo",
+      "originalTitle": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "published": "2026-12-10 22:26 KST",
+      "date": "2026-12-10",
+      "section": "테크 / IT",
+      "title": "하그레이브스 랜스다운 고객, 사이버 공격 후 계좌 확인 서비스 접근 어려움",
+      "lead": "하그레이브스 랜스다운 고객들이 회사가 지정한 신용 및 신분 확인 서비스에 접근하기 어려움을 보고하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d25ad06abd0cd42b69556ba0",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "originalTitle": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "published": "2026-12-10 22:00 KST",
+      "date": "2026-12-10",
+      "section": "테크 / IT",
+      "title": "채소 살충의 미래, AI와 레이저 기술로 화학 살충제 감소 가능성",
+      "lead": "연구자들은 식물이 레이저로 공격받을 것을 기대하지 않는다는 점을 언급하며, 최신 기술이 농장에서 유해 화학물질과 비용을 크게 줄일 수 있음을 시사했다.",
       "format": "brief",
       "importance": null
     }
