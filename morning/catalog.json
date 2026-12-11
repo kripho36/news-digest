@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-12",
+      "releaseAt": "2026-12-12T07:00:00+09:00",
+      "preparedAt": "2026-12-12T01:29:01+09:00",
+      "generated": "2026년 12월 12일 07:00 KST",
+      "summary": "온라인 사용자는 자녀에게 자신의 성을 전달하고 공공 인식을 조금이라도 바꾸고 싶다고 말했다. 원문 제목 · Children allowed to keep gold jewellery worth €28,000 found in German woods. 基准 유가가 미국과 이스라엘의 사건으로 인해 중동 지역의 긴장 완화 기대에 따라 하락했다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-e1ef96b889cf7dc838bb5809",
+          "news-ec9aed0dd3691c13fd62966b",
+          "news-98d01e04d432d1fa17be6771"
+        ],
+        "us_politics": [
+          "news-6f70cb45d7a8f705a157da80",
+          "news-f6012a0bd05bcfa5d8b3a965",
+          "news-bc902d4d23221888202f8359"
+        ],
+        "world": [
+          "news-901b05ba4459a2b9972e9c14",
+          "news-8d7dc4f7510cd91964849561",
+          "news-f46c204104a41f6824ec6d3b"
+        ],
+        "finance": [
+          "news-4bd6c3838b9c6fda1fc345c7",
+          "news-7c95feb1b01b11d320d39c9d",
+          "news-c5300015b48337336ab39f54"
+        ],
+        "tech": [
+          "news-4f6cae4d3fc8c339ed9e134d",
+          "news-6bcda5096ade6960ac69a72a",
+          "news-1349a0415224ea4c278f6006"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2026-12-11",
       "releaseAt": "2026-12-11T07:00:00+09:00",
       "preparedAt": "2026-12-11T00:26:45+09:00",
@@ -1019,6 +1057,204 @@
       "section": "테크 / IT",
       "title": "채소 살충의 미래, AI와 레이저 기술로 화학 살충제 감소 가능성",
       "lead": "연구자들은 식물이 레이저로 공격받을 것을 기대하지 않는다는 점을 언급하며, 최신 기술이 농장에서 유해 화학물질과 비용을 크게 줄일 수 있음을 시사했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e1ef96b889cf7dc838bb5809",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/20261212/why-is-it-still-so-hard-for-korean-children-to-take-their-mothers-surname",
+      "originalTitle": "Why is it still so hard for Korean children to take their mother's surname?",
+      "published": "2026-12-12 01:27 KST",
+      "date": "2026-12-12",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국 아이들이 어머니의 성을 쓰기 어렵기 때문에 왜 여전히 어려운가",
+      "lead": "온라인 사용자는 자녀에게 자신의 성을 전달하고 공공 인식을 조금이라도 바꾸고 싶다고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ec9aed0dd3691c13fd62966b",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/20261212/digital-conversion-studio-restore-precious-memories-for-home-video-generation",
+      "originalTitle": "Digital conversion studio restore precious memories for home-video generation",
+      "published": "2026-12-12 01:27 KST",
+      "date": "2026-12-12",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "디지털 컨버전스 스튜디오, 가정 영상 시대의 흔적을 회복해 소중한 기억을 되살림",
+      "lead": "1990년대 가정 영상 붐 시기의 캠코더를 통해 보관된 테이프에서 사망한 가족의 추억을 회복하는 프로젝트가 진행되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-98d01e04d432d1fa17be6771",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261211005700320",
+      "originalTitle": "Seoul cuts fuel price caps as oil prices ease",
+      "published": "2026-12-11 18:00 KST",
+      "date": "2026-12-11",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울, 석유가격 하락에 연료가격 제한 완화",
+      "lead": "한국은 석유가격 하락에 따라 연료가격 제한을 조정했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-6f70cb45d7a8f705a157da80",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+      "originalTitle": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+      "published": "2026-12-12 00:18 KST",
+      "date": "2026-12-12",
+      "section": "미국 정치",
+      "title": "레퍼블릭안 미국 상원의원, 500파운드 폭탄을 크리스마스 트리로 보여서 비판받고 있음",
+      "lead": "패러티안 크리스천이 인근 미국 국회 사무실에서 폭탄을 트리로 보는 것을 보고 충격을 받았다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f6012a0bd05bcfa5d8b3a965",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "originalTitle": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "published": "2026-12-11 21:14 KST",
+      "date": "2026-12-11",
+      "section": "미국 정치",
+      "title": "이스엔코트, 이스라엘 신임 정부 수반으로 취임. 디에인 리엄, 종말암 진단 후 의료적 사망을 원하는 이유",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-bc902d4d23221888202f8359",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/new-york-subway-attack-jacky-jie-cai-liang",
+      "originalTitle": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang",
+      "published": "2026-12-11 21:00 KST",
+      "date": "2026-12-11",
+      "section": "미국 정치",
+      "title": "뉴욕 지하철에서 중국인 요리사 쇼우리의 폭행사건으로 정치적 책임 묻기",
+      "lead": "뉴욕 지하철에서 42세 중국인 요리사 쇼우리가 무력으로 쓰러진 사건이 발생했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-901b05ba4459a2b9972e9c14",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c6z745dg4q7go",
+      "originalTitle": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "published": "2026-12-12 00:11 KST",
+      "date": "2026-12-12",
+      "section": "세계",
+      "title": "원문 제목 · Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-8d7dc4f7510cd91964849561",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cm8792v3zn8lo",
+      "originalTitle": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "published": "2026-12-11 23:55 KST",
+      "date": "2026-12-11",
+      "section": "세계",
+      "title": "다크앤롤과 신과 약물의 의미 - 도너 맥리언의 애미리칸 피에의 진정한 의미",
+      "lead": "도너 맥리언의 노래 '애미리칸 피에'의 가사가 많은 논란을 불러일으켰지만, 맥리언은 사망 전에 그 의미를 공개했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f46c204104a41f6824ec6d3b",
+      "source": "DW",
+      "url": "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "How Indian migration patterns are shaped by gender",
+      "published": "2026-12-11 23:26 KST",
+      "date": "2026-12-11",
+      "section": "세계",
+      "title": "인도 이민 패턴, 성별로 나뉘는 이유",
+      "lead": "인도 남성은 중동 국가로, 여성은 서유럽 국가로 이민하는 경향이 있다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4bd6c3838b9c6fda1fc345c7",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c3vg2qy2v857o",
+      "originalTitle": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "published": "2026-12-11 22:53 KST",
+      "date": "2026-12-11",
+      "section": "금융 / 경제",
+      "title": "유가, 미국-이란 전쟁 평화 기대로 8월 이후 최저치 달성",
+      "lead": "基准 유가가 미국과 이스라엘의 사건으로 인해 중동 지역의 긴장 완화 기대에 따라 하락했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7c95feb1b01b11d320d39c9d",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cky97rvwd9eyo",
+      "originalTitle": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "published": "2026-12-11 22:47 KST",
+      "date": "2026-12-11",
+      "section": "금융 / 경제",
+      "title": "주유소 가격 12펜스 더 비싸지기까지 '블랙스팟' 지역에서 판매 증가",
+      "lead": "경쟁 감독은 판매 업체가 적은 지역에서 주유소 가격이 더 높다는 것을 지적했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c5300015b48337336ab39f54",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "originalTitle": "AI is about to bestow income inequality we’ve never seen before",
+      "published": "2026-12-11 20:00 KST",
+      "date": "2026-12-11",
+      "section": "금융 / 경제",
+      "title": "AI가 가져올 소득 불평등이 과거에 없던 규모로 확대될 것이라는 우려",
+      "lead": "인공지능 시대의 소득 분배가 인간과 기계 간의 경쟁으로 형성될 것이라는 점이 점점 명확해지고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4f6cae4d3fc8c339ed9e134d",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/c3n0lvylpgevo",
+      "originalTitle": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "published": "2026-12-12 01:28 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "하리, 메이건과 전 정부 고위 관료들의 여권이 보안 침해로 노출된 것으로 나타남",
+      "lead": "보안 연구자에 따르면 6개국의 이민 시스템에 존재하는 취약점으로 수백만 명의 여권과 비자 정보에 접근할 수 있었으며, 이는 여권 노출로 이어졌다고 한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-6bcda5096ade6960ac69a72a",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/c6gm3dmwye4yo",
+      "originalTitle": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
+      "published": "2026-12-12 01:21 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "패스포트 해커가 우리 쪽에 있었다는 소문, AI가 게임을 바꾸고 있다",
+      "lead": "Eaton Zveare는 범죄자가 악용하기 전에 약점을 찾아내려는 해커이지만, AI의 발전으로 그게 더 이상 효과가 없다고 한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1349a0415224ea4c278f6006",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "originalTitle": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "published": "2026-12-12 01:07 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "이론 마스의 테네시 데이터센터, 우주에서 감지 가능한 공기 오염 발생",
+      "lead": "이론 마스의 테네시 데이터센터가 자연가스 터빈을 이용해 운영되며 공기 오염이 우주에서 감지될 수 있는 정도로 발생했다.",
       "format": "brief",
       "importance": null
     }
