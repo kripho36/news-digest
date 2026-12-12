@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-13",
+      "releaseAt": "2026-12-13T07:00:00+09:00",
+      "preparedAt": "2026-12-13T00:39:21+09:00",
+      "generated": "2026년 12월 13일 07:00 KST",
+      "summary": "스트리트키즈가 9년간 K팝 활동을 통해 나이가 많아 보인다고 말했다. 19세의 용의자가 무기로 맞아 사망했으며, 그는 신체 방어복에 스와스카를 찍은 상태로 있었다. 원문 제목 · Ryanair and Jet2 hit by data breach on 575,000 passengers.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-e0389240a235c07915c4d29a",
+          "news-df0b4db5260172f6765a9b1b",
+          "news-500ed80d3cbe697949e38658"
+        ],
+        "us_politics": [
+          "news-ba825cb38664c5ef8251eece",
+          "news-0272acd6533f33494d214dd1",
+          "news-ce0c98a827578a5aaa15d66d"
+        ],
+        "world": [
+          "news-1ddffdc3f7df5b163a1aacc5",
+          "news-cb4e0714b6d0bb6ac95cd183",
+          "news-fed4b5a25a2a6ef589f5097d"
+        ],
+        "finance": [
+          "news-d9f1c799c3fe2447797262ea",
+          "news-d8aba15755097ec4d69520e8",
+          "news-7989e4ab0901412436af2ffa"
+        ],
+        "tech": [
+          "news-01538e117f07f52f7d3a70cd",
+          "news-2c9b9f379fe36a68f49ec58d",
+          "news-45200a65706a9f445f7e5492"
+        ]
+      },
+      "internationalCount": 1
+    },
+    {
       "date": "2026-12-12",
       "releaseAt": "2026-12-12T07:00:00+09:00",
       "preparedAt": "2026-12-12T01:29:01+09:00",
@@ -1255,6 +1293,204 @@
       "section": "테크 / IT",
       "title": "이론 마스의 테네시 데이터센터, 우주에서 감지 가능한 공기 오염 발생",
       "lead": "이론 마스의 테네시 데이터센터가 자연가스 터빈을 이용해 운영되며 공기 오염이 우주에서 감지될 수 있는 정도로 발생했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e0389240a235c07915c4d29a",
+      "source": "BBC Asia",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+      "originalTitle": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "published": "2026-12-12 08:09 KST",
+      "date": "2026-12-12",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "스트리트키즈, 9년 K팝 활동 후 나이가 많아 보인다고 밝히지만 모두 30세 미만",
+      "lead": "스트리트키즈가 9년간 K팝 활동을 통해 나이가 많아 보인다고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-df0b4db5260172f6765a9b1b",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261212002100320",
+      "originalTitle": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
+      "published": "2026-12-12 23:10 KST",
+      "date": "2026-12-12",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "북한, 일본이 홋카이도에 장거리 미사일 배치를 비판",
+      "lead": "북한이 일본이 홋카이도에 장거리 미사일을 배치한 것을 비판했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-500ed80d3cbe697949e38658",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261212000700315",
+      "originalTitle": "Today in Korean history",
+      "published": "2026-12-12 14:00 KST",
+      "date": "2026-12-12",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "12월 13일, 한국 역사 속 오늘",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ba825cb38664c5ef8251eece",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office",
+      "originalTitle": "‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office",
+      "published": "2026-12-13 00:00 KST",
+      "date": "2026-12-13",
+      "section": "미국 정치",
+      "title": "전환성별 지자체 의원들, 정치의 고통에 대한 참조를 이끌어낸다",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-0272acd6533f33494d214dd1",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028",
+      "originalTitle": "Which Democrats might run for president in 2028?",
+      "published": "2026-12-12 23:00 KST",
+      "date": "2026-12-12",
+      "section": "미국 정치",
+      "title": "2028 대선 후보 후보자들, 누구일까?",
+      "lead": "더 가디언은 2028 대선 후보 후보자들의 가능성을 조기에 파악한 가이드를 제시했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ce0c98a827578a5aaa15d66d",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+      "originalTitle": "Senate passes stopgap bill, narrowly averting government shutdown",
+      "published": "2026-12-12 21:40 KST",
+      "date": "2026-12-12",
+      "section": "미국 정치",
+      "title": "senate, government 운영을 위한 임시 조례 통과",
+      "lead": "국회 상원이 정부 운영을 위해 3월 중순까지 재정을 지원하는 조례를 의결했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1ddffdc3f7df5b163a1aacc5",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro",
+      "originalTitle": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "published": "2026-12-12 23:21 KST",
+      "date": "2026-12-12",
+      "section": "세계",
+      "title": "밀워키 모스크에서 발생한 '타겟된 공격'으로 1명 사망",
+      "lead": "19세의 용의자가 무기로 맞아 사망했으며, 그는 신체 방어복에 스와스카를 찍은 상태로 있었다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-cb4e0714b6d0bb6ac95cd183",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+      "published": "2026-12-12 23:06 KST",
+      "date": "2026-12-12",
+      "section": "세계",
+      "title": "인도, 캐나다 양국 관계 재건 노력, 2023년 살인 사건 후 지속된 긴장 완화 시도",
+      "lead": "인도의 네르네드 모디 총리가 캐나다를 방문하며 두 정부 간 관계를 재설정하려는 노력이 시작됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-fed4b5a25a2a6ef589f5097d",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cjr4g9q5k1eko",
+      "originalTitle": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "published": "2026-12-12 22:56 KST",
+      "date": "2026-12-12",
+      "section": "세계",
+      "title": "이전 카탈로니아 대통령, 외로운 지방 독립 운동 재개",
+      "lead": "이전 카탈로니아 대통령 카레스 푸이드먼트는 2017년 지역 정부가 독립 선거를 조직한 후 벨기에로 이주해 경찰 체포를 피했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d9f1c799c3fe2447797262ea",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cwgkl47djn35o",
+      "originalTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "published": "2026-12-12 20:14 KST",
+      "date": "2026-12-12",
+      "section": "금융 / 경제",
+      "title": "원문 제목 · Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d8aba15755097ec4d69520e8",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cqx2wd0rxzjlo",
+      "originalTitle": "Free kids' Christmas events at 'challenging time'",
+      "published": "2026-12-12 18:17 KST",
+      "date": "2026-12-12",
+      "section": "금융 / 경제",
+      "title": "유아를 위한 크리스마스 행사, 어려운 시기에도 진행",
+      "lead": "링컨셔 쿨토우는 무료 학교 식사를 받는 아이들을 위한 프로그램을 확대하고자 한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7989e4ab0901412436af2ffa",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+      "originalTitle": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "published": "2026-12-11 19:10 KST",
+      "date": "2026-12-11",
+      "section": "금융 / 경제",
+      "title": "유류가격, 이란 전쟁 완화 기대로 8월 이후 최저 수준으로 하락",
+      "lead": "유류가격이 8월 이후 최저 수준으로 하락했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-01538e117f07f52f7d3a70cd",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "originalTitle": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+      "published": "2026-12-12 21:00 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "서울의 택배 전선에서 조용한 배달과 젖은 패키지 이야기",
+      "lead": "다이아나는 오스터시어의 작은 마을에서 산재한 택배를 수거해 왔지만, 아마존에서 배달받은 패키지들이 근처 보호관에서 배달되는 것으로 나타났다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2c9b9f379fe36a68f49ec58d",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "originalTitle": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "published": "2026-12-12 20:22 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "프리미어 인, 군트리, 제트2 등 기업, 최신 사이버 공격 피해",
+      "lead": "프리미어 인, 군트리, 제트2 등이 사이버 공격으로 데이터 유출을 보고했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-45200a65706a9f445f7e5492",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+      "originalTitle": "Tech Now",
+      "published": "2026-12-12 10:00 KST",
+      "date": "2026-12-12",
+      "section": "테크 / IT",
+      "title": "테크, 페인란드에서 레이너 헤르딩을 돕는 기술을 관찰",
+      "lead": "아드리엔 마우리가 페인란드에서 기술이 레이너 헤르딩에 어떻게 도움을 주는지 확인하고 있다.",
       "format": "brief",
       "importance": null
     }
