@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-15",
+      "releaseAt": "2026-12-15T07:00:00+09:00",
+      "preparedAt": "2026-12-15T00:44:22+09:00",
+      "generated": "2026년 12월 15일 07:00 KST",
+      "summary": "중국, 일본, 한국이 합계 GDP 28조 달러를 넘는 동아시아 국가로서 G20 회의에 참가한다. 원문 제목 · When dialogue takes courage: DW in Tanzania. 투자사 애줄이가 보안 사고를 확인하고 영향을 받은 고객에게 연락하고 있다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-19216707095d54e57610c041",
+          "news-228c4a2371e7b95961035d17",
+          "news-c4671890af99e1f879ce7eb9"
+        ],
+        "us_politics": [
+          "news-2eac13a7ba3edd05b51f0840",
+          "news-46193ffce6049bbdcfa58559",
+          "news-a39e4db7509a0f006482f501"
+        ],
+        "world": [
+          "news-a8f5bc60a112943f1737f8b2",
+          "news-c162769b73ac8a709b324f95",
+          "news-b1f3e1d7d5bc1e3133cf71f1"
+        ],
+        "finance": [
+          "news-8df0d523103ecdb0f136681e",
+          "news-e5b7f3798b3feabb11502990",
+          "news-1375887a9ffc361d0dd9522b"
+        ],
+        "tech": [
+          "news-3e87d7f85f288871328cbad8",
+          "news-1ecd063dd3399b3b54abb4c1",
+          "news-ef9ffdd1a3ea4be451307a9e"
+        ]
+      },
+      "internationalCount": 1
+    },
+    {
       "date": "2026-12-14",
       "releaseAt": "2026-12-14T18:11:19+09:00",
       "preparedAt": "2026-12-14T18:09:16+09:00",
@@ -1742,6 +1780,204 @@
       "section": "테크 / IT",
       "title": "원문 제목 · Anthropic boss says 'we don't know how' AI models work",
       "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-19216707095d54e57610c041",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+      "originalTitle": "China, Japan and South Korea bring competing interests to G20",
+      "published": "2026-12-14 18:41 KST",
+      "date": "2026-12-14",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "중국, 일본, 한국, G20에서 경쟁적인 이익 충돌",
+      "lead": "중국, 일본, 한국이 합계 GDP 28조 달러를 넘는 동아시아 국가로서 G20 회의에 참가한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-228c4a2371e7b95961035d17",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261214010800315",
+      "originalTitle": "Seoul subway Line 1 partially resumes after hours of disruption",
+      "published": "2026-12-14 22:22 KST",
+      "date": "2026-12-14",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울 지하철 1호선 일부 재개통",
+      "lead": "서울 지하철 1호선의 북부 구간에서 운영이 일부 복귀했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c4671890af99e1f879ce7eb9",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261214009451320",
+      "originalTitle": "(LEAD) Industry minister to meet Lutnick for trade talks",
+      "published": "2026-12-14 20:12 KST",
+      "date": "2026-12-14",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "산업부 장관, 뒤트尼克과 무역 협상 회동",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2eac13a7ba3edd05b51f0840",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "originalTitle": "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+      "published": "2026-12-15 00:23 KST",
+      "date": "2026-12-15",
+      "section": "미국 정치",
+      "title": "하우스, farmland 구매에 대한 중국 기업 금지 조항에 투표를 앞두고",
+      "lead": "정당 하우스 의장 마이크 존슨은 중국 기업이 미국 농지 구매를 금지하는 조항에 대해 월요일 또는 화요일에 투표를 할 것이라고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-46193ffce6049bbdcfa58559",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+      "originalTitle": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+      "published": "2026-12-14 21:02 KST",
+      "date": "2026-12-14",
+      "section": "미국 정치",
+      "title": "트럼프, 플로리다에서 G20 정상 회의 개최하고 라이스 쿡에 대한 '청취' 회의 열람",
+      "lead": "트럼프는 플로리다에서 G20 정상 회의를 개최하고, 라이스 쿡에 대한 '청취' 회의를 열었다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a39e4db7509a0f006482f501",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
+      "originalTitle": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
+      "published": "2026-12-14 21:00 KST",
+      "date": "2026-12-14",
+      "section": "미국 정치",
+      "title": "파리 히든, 딥페이크 폭력 영상에 대한 반대를 선언",
+      "lead": "파리 히든이 최근 캔퍼스 Hill의 법사들과 함께 딥페이크 폭력 영상에 대한 대응을 촉구하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a8f5bc60a112943f1737f8b2",
+      "source": "DW",
+      "url": "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "When dialogue takes courage: DW in Tanzania",
+      "published": "2026-12-15 00:12 KST",
+      "date": "2026-12-15",
+      "section": "세계",
+      "title": "원문 제목 · When dialogue takes courage: DW in Tanzania",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c162769b73ac8a709b324f95",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c6p9d30727jro",
+      "originalTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "published": "2026-12-15 00:03 KST",
+      "date": "2026-12-15",
+      "section": "세계",
+      "title": "중국 지진 61명 사망, 구조 작업 중 추운 날씨에 생존자 찾기",
+      "lead": "중국 과산 지역에서 발생한 지진으로 61명이 사망했으며, 붕괴된 건물과 집에 수십 명이 갇혀 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b1f3e1d7d5bc1e3133cf71f1",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cqlykmdj3w28o",
+      "originalTitle": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "published": "2026-12-14 23:56 KST",
+      "date": "2026-12-14",
+      "section": "세계",
+      "title": "라고스, 기네스 월드 레코드 도전을 위한 반려동물 카르날 개최",
+      "lead": "라고스에서 반려동물의 최대 집합을 기록하려는 시도가 진행됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-8df0d523103ecdb0f136681e",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c63rgez27zp9o",
+      "originalTitle": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "published": "2026-12-15 00:40 KST",
+      "date": "2026-12-15",
+      "section": "금융 / 경제",
+      "title": "투자사 애줄이 최신에 시스템 침해 의심",
+      "lead": "투자사 애줄이가 보안 사고를 확인하고 영향을 받은 고객에게 연락하고 있다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e5b7f3798b3feabb11502990",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o",
+      "originalTitle": "What's happening with BP's sell-off in the North Sea?",
+      "published": "2026-12-14 23:38 KST",
+      "date": "2026-12-14",
+      "section": "금융 / 경제",
+      "title": "BP, 60년 만에 북해에서 철수, 36억 달러 계약 체결",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1375887a9ffc361d0dd9522b",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
+      "originalTitle": "Kristen Welker on prepping for ‘Meet the Press’, exhilarating interviews – and grilling Trump",
+      "published": "2026-12-14 20:00 KST",
+      "date": "2026-12-14",
+      "section": "금융 / 경제",
+      "title": "크리스텐 웰커, '미트 더 프레스' 준비와 트럼프 인터뷰에 대한 강한 질문으로 유명해지기",
+      "lead": "크리스텐 웰커는 '미트 더 프레스'를 진행하면서 정치적 대화에서 극도로 강한 질문을 던지는 것으로 유명해졌다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-3e87d7f85f288871328cbad8",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "originalTitle": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "published": "2026-12-14 22:33 KST",
+      "date": "2026-12-14",
+      "section": "테크 / IT",
+      "title": "티커를 통해 정치인을 공격하는 '고온' 조직, 틱톡에서 서비스 광고",
+      "lead": "케냐의 정치인들이 경쟁자들을 공격하기 위해 고용하는 조직이 틱톡을 이용해 서비스를 광고하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1ecd063dd3399b3b54abb4c1",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/ckedq7xpxql7o",
+      "originalTitle": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "published": "2026-12-14 21:53 KST",
+      "date": "2026-12-14",
+      "section": "테크 / IT",
+      "title": "메타, 인스타그램·페이스북·와이파이 메신저 서비스 중단 후 문제 해결",
+      "lead": "메타 측은 서비스 중단을 \"가능한 가장 빠르게 해결했다\"고 밝히고 사용자들에게 사과했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ef9ffdd1a3ea4be451307a9e",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "originalTitle": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "published": "2026-12-14 21:00 KST",
+      "date": "2026-12-14",
+      "section": "테크 / IT",
+      "title": "AI 기업들, G20 미야미 회의에서 사이버 공격 '해결책' 제공을 요청",
+      "lead": "세계 주요국 지도자들이 미야미 G20 회의에서 AI 기업들에게 사이버 공격을 억제하기 위한 솔루션을 제시를 요청했다.",
       "format": "brief",
       "importance": null
     }
