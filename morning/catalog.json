@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-19",
+      "releaseAt": "2026-12-19T08:55:57+09:00",
+      "preparedAt": "2026-12-19T08:52:40+09:00",
+      "generated": "2026년 12월 19일 08:55 KST",
+      "summary": "북한은 최근 유엔이 인권 문제를 비판하는 결의안을 정치적 목적의 움직임으로 지적하며, 미국과 유럽 국가들의 이중 기준을 비판했다. 원문 제목 · US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster. 스코틀랜드 리테일 컨소시엄이 생활비 상승이 영업을 침해하고 있다고 밝혔다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-158c0b3a9eee2a2d096abd13",
+          "news-72b8f07ebaa951cba795367f",
+          "news-7a21129ceef55c70bee5a557"
+        ],
+        "us_politics": [
+          "news-d464d9e4f94d9f9a141c321c",
+          "news-fb0f8ad4442f504bd9b5a1d9",
+          "news-98397a910613a7b79fae8a15"
+        ],
+        "world": [
+          "news-35a4bc879c2417125636f382",
+          "news-beae6394725fe26108c9c5b5",
+          "news-f0e80d87cbc44ceaf7727aa6"
+        ],
+        "finance": [
+          "news-2e3d7f4d2aa76040d44385e5",
+          "news-b0679d0a77f52342bd24b68a",
+          "news-32cbc962f1105237f58ed44b"
+        ],
+        "tech": [
+          "news-dda0fc9257e496ce8902162e",
+          "news-3ba21b3c2c417a989985f1a3",
+          "news-bc36e9e554bbbfe01d907f4f"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2026-12-18",
       "releaseAt": "2026-12-18T08:56:02+09:00",
       "preparedAt": "2026-12-18T08:51:45+09:00",
@@ -2731,6 +2769,204 @@
       "section": "테크 / IT",
       "title": "영국과 뉴질랜드, 필수품 보관을 당부하지만 오스트레일리아는 왜 그러하지 않나",
       "lead": "사이버 공격이 서비스 중단이나 전자 결제를 방해할 경우 시민들은 왜 노동당이 충분히 경고하지 않았는지 묻는다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-158c0b3a9eee2a2d096abd13",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korea-denounces-un-human-rights-resolution-as-political-provocation",
+      "originalTitle": "N. Korea denounces UN human rights resolution as 'political provocation'",
+      "published": "2026-12-19 08:52 KST",
+      "date": "2026-12-19",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "북한, 유엔 인권 결의안을 '정치적 자극'으로 비난",
+      "lead": "북한은 최근 유엔이 인권 문제를 비판하는 결의안을 정치적 목적의 움직임으로 지적하며, 미국과 유럽 국가들의 이중 기준을 비판했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-72b8f07ebaa951cba795367f",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media",
+      "originalTitle": "N. Korean leader presides over key party meeting to set 2027 policy direction: state media",
+      "published": "2026-12-19 08:52 KST",
+      "date": "2026-12-19",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "김정은 북한 지도자, 2027년 정책 방향 설정을 위한 핵심 당 회의 주재",
+      "lead": "북한 김정은 지도자가 평양에서 열린 당의 핵심 회의에서 다음 해 정책 방향을 설정했다고 정부 언론이 보도했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7a21129ceef55c70bee5a557",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261219000653315",
+      "originalTitle": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security",
+      "published": "2026-12-19 08:34 KST",
+      "date": "2026-12-19",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "이재정, 트럼프와 경제·안보 분야에서 한국이 더 할 수 있는 방안 논의",
+      "lead": "남한 대통령 이재정이 트럼프와 경제·안보 분야에서 한국이 더 할 수 있는 방안을 논의할 것이라고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d464d9e4f94d9f9a141c321c",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "originalTitle": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "published": "2026-12-19 08:47 KST",
+      "date": "2026-12-19",
+      "section": "미국 정치",
+      "title": "국회 윤리위원회, 코리 밀스 의원에 대한 범죄 조사 요청",
+      "lead": "국회 윤리위원회는 밀스 의원의 재정, 여행 및 여성과의 관계에 대한 광범위한 조사 결과를 바탕으로 그를 범죄 조사 대상으로 지정했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-fb0f8ad4442f504bd9b5a1d9",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+      "originalTitle": "The Nvidia scandal is coming for the Trump administration",
+      "published": "2026-12-19 08:07 KST",
+      "date": "2026-12-19",
+      "section": "미국 정치",
+      "title": "Nvidia 스캔들, 트럼프 행정부에 영향 확대",
+      "lead": "Nvidia 스캔드가 발생한 이후 정치, 비즈니스 및 국방 분야에서 영향이 점차 커지고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-98397a910613a7b79fae8a15",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "originalTitle": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "published": "2026-12-19 07:38 KST",
+      "date": "2026-12-19",
+      "section": "미국 정치",
+      "title": "트럼프, 에프스턴 법안을 철회한 것이 '국가·정당·자신에게 가장 나쁜 행동'이었다고 비판하는 마스이",
+      "lead": "트럼프가 에프스턴 법안을 철회한 것이 '국가·정당·자신에게 가장 나쁜 행동'이었다고 비판하는 마스이가 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-35a4bc879c2417125636f382",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
+      "originalTitle": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "published": "2026-12-19 08:17 KST",
+      "date": "2026-12-19",
+      "section": "세계",
+      "title": "원문 제목 · US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-beae6394725fe26108c9c5b5",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/crkgvv488pj9o",
+      "originalTitle": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "published": "2026-12-19 08:01 KST",
+      "date": "2026-12-19",
+      "section": "세계",
+      "title": "홍콩 활동가, 추가 10년형 선고 후 친구들에게서 기억을 지키기 위해 편지를 쓴다",
+      "lead": "홍콩 활동가의 친구들에게 보낸 편지가 그가 세상을 잃은 가운데 도시를 기억하는 데 중요한 역할을 하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f0e80d87cbc44ceaf7727aa6",
+      "source": "DW",
+      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "published": "2026-12-19 04:17 KST",
+      "date": "2026-12-19",
+      "section": "세계",
+      "title": "국회, 트럼프의 반대를 넘어 에프스틴 파일 투명성법 II 시행",
+      "lead": "국회가 트럼프 대통령의 반대를 넘어 에프스틴 파일 투명성법 II를 통과시켜 시행했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2e3d7f4d2aa76040d44385e5",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cm879702nqwvo",
+      "originalTitle": "Late Christmas shopping surge 'essential' says retail association",
+      "published": "2026-12-19 08:01 KST",
+      "date": "2026-12-19",
+      "section": "금융 / 경제",
+      "title": "크리스마스 후 쇼핑 수요 급증, 영업 협회 '필수적' 주장",
+      "lead": "스코틀랜드 리테일 컨소시엄이 생활비 상승이 영업을 침해하고 있다고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b0679d0a77f52342bd24b68a",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cqe9k90ky08do",
+      "originalTitle": "Gas bills to rise by £237 a year from January",
+      "published": "2026-12-19 06:26 KST",
+      "date": "2026-12-19",
+      "section": "금융 / 경제",
+      "title": "맨 섬 에너지 요금 1년간 £237 상승 예정",
+      "lead": "맨 섬 에너지 요금이 새해부터 26.5% 상승할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-32cbc962f1105237f58ed44b",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+      "originalTitle": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+      "published": "2026-12-18 20:00 KST",
+      "date": "2026-12-18",
+      "section": "금융 / 경제",
+      "title": "린아 캐런, 미국 대기업의 '무력과 동참'을 지적",
+      "lead": "린아 캐런은 미국 대기업의 무력과 동참을 지적하며, 최근 중간 선거 이후 새로 당선된 정치인들로부터 조언을 받고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-dda0fc9257e496ce8902162e",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/cxlyllyzmj93o",
+      "originalTitle": "007 will return - James Bond game sequel revealed to be in the works",
+      "published": "2026-12-19 03:08 KST",
+      "date": "2026-12-19",
+      "section": "테크 / IT",
+      "title": "007, 제임스 본드 게임 시리즈 후속편 개발 중",
+      "lead": "스튜디오의 대표 Hakan Abrak은 후속작이 'First Light'를 여러 측면에서 이어갈 것이라고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-3ba21b3c2c417a989985f1a3",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "originalTitle": "We have never seen this many cyber-attacks. This is why they're happening",
+      "published": "2026-12-19 01:25 KST",
+      "date": "2026-12-19",
+      "section": "테크 / IT",
+      "title": "최근 2개월간 사이버 공격 급증, 대기업과 서비스에 영향",
+      "lead": "최근 2개월간 사이버 공격이 급격히 증가해 대기업과 서비스에 영향을 미치고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-bc36e9e554bbbfe01d907f4f",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "originalTitle": "Anthropic paid UK staff £1.2m on average last year",
+      "published": "2026-12-18 23:57 KST",
+      "date": "2026-12-18",
+      "section": "테크 / IT",
+      "title": "Anthropic, UK 직원 평균 연봉 £1.2m, 전년 대비 약 두 배 증가",
+      "lead": "Anthropic의 UK 직원이 2025년에 평균 £1.2m를 받았다.",
       "format": "brief",
       "importance": null
     }
