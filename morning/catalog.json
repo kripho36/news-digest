@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-23",
+      "releaseAt": "2026-12-23T09:45:48+09:00",
+      "preparedAt": "2026-12-23T09:43:59+09:00",
+      "generated": "2026년 12월 23일 09:45 KST",
+      "summary": "서울 증시는 월스트리트의 하락에 비해 오픈 후 상승하며, 기준 지수 KOSPI가 5,264.76에 달했고, 0.53퍼센트 상승한 후 1.77퍼센트 상승한 91.35포인트로 마감했다. 트럼프가 화이트하우스 근처 역사적 부동산을 라이브러리 기금회에 팔기로 합의했다. 대부분의 물가가 상승하는 가운데 텔레비전은 더 나은 가치를 제공하고 있다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-12fea32b4f40950d45e5df86",
+          "news-51296b7a7575cc2603c38a00",
+          "news-1afff2ba53990fd52d14c71b"
+        ],
+        "us_politics": [
+          "news-b3a6388e89d6cddd91aa8f07",
+          "news-578268a8d14aa9a37de0757c",
+          "news-eda3bf2a39844c24a2d02080"
+        ],
+        "world": [
+          "news-51a522948cb1b69ba785ccf4",
+          "news-1a34b8e528b54578e9edacf1",
+          "news-ab9c968c9cde275064db2acd"
+        ],
+        "finance": [
+          "news-d0afe0800c4e2333b2b3391e",
+          "news-87a3f7e0f60ba856336e7ddf",
+          "news-aba454d97079b6efaa85ba33"
+        ],
+        "tech": [
+          "news-1d7dfe18d31aceac136c46a8",
+          "news-e6d41fa48584164d1a1bebf5",
+          "news-e7fd8ba43d6e1deca7e42781"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2026-12-22",
       "releaseAt": "2026-12-22T11:27:04+09:00",
       "preparedAt": "2026-12-22T11:23:14+09:00",
@@ -3735,6 +3773,204 @@
       "section": "테크 / IT",
       "title": "마이크로소프트 대표, 새로운 AI 모델로 인한 '항상 증가하는 세금'에 강력 반발",
       "lead": "사티 나델라가 주요 AI 중심 기업들이 만든 사이버 문제의 수가 해결되는 문제보다 많다고 비판했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-12fea32b4f40950d45e5df86",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20261223/seoul-shares-open-higher-despite-wall-street-losses",
+      "originalTitle": "Seoul shares open higher despite Wall Street losses",
+      "published": "2026-12-23 09:42 KST",
+      "date": "2026-12-23",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울 증시 오픈 상승, 월스트리트 하락에 비해 반등",
+      "lead": "서울 증시는 월스트리트의 하락에 비해 오픈 후 상승하며, 기준 지수 KOSPI가 5,264.76에 달했고, 0.53퍼센트 상승한 후 1.77퍼센트 상승한 91.35포인트로 마감했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-51296b7a7575cc2603c38a00",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261223/pm-to-announce-public-institutions-to-move-out-of-seoul",
+      "originalTitle": "PM to announce public institutions to move out of Seoul",
+      "published": "2026-12-23 09:42 KST",
+      "date": "2026-12-23",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "국무총리, 서울에서 이탈할 공공기관 리스트 발표",
+      "lead": "국무총리 한성숙이 수요일 서울 외 지역으로 이전할 공공기관 리스트를 발표할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1afff2ba53990fd52d14c71b",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261223001151320",
+      "originalTitle": "(LEAD) Seoul shares open higher despite Wall Street losses",
+      "published": "2026-12-23 09:25 KST",
+      "date": "2026-12-23",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울증권시장 오픈 상승, 월스트리트 하락에도",
+      "lead": "서울 증권시장이 월스트리트 하락에도 오픈 상승을 기록했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b3a6388e89d6cddd91aa8f07",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "originalTitle": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
+      "published": "2026-12-23 09:30 KST",
+      "date": "2026-12-23",
+      "section": "미국 정치",
+      "title": "트럼프, 이스라엘 신임 정부 책임자와의 개인 회동 후 '즉각적' 이란 정책 없음을 밝힘",
+      "lead": "트럼프는 마라라고에서 보도자들에게 질문을 받으며 이란에 대한 즉각적인 정책을 내놓지 않을 것이라고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-578268a8d14aa9a37de0757c",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "originalTitle": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "published": "2026-12-23 07:55 KST",
+      "date": "2026-12-23",
+      "section": "미국 정치",
+      "title": "트럼프, 이스라엘 총리 가디 이스케노트와 따뜻한 인사 나누기",
+      "lead": "미국 대통령 도널드 트럼프는 이스라엘 총리 가디 이스케노트를 마라라고에 맞이했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-eda3bf2a39844c24a2d02080",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+      "originalTitle": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+      "published": "2026-12-23 07:49 KST",
+      "date": "2026-12-23",
+      "section": "미국 정치",
+      "title": "재선 의원, 레드크로스 본부 매각에 대한 민주당 계획 논의",
+      "lead": "트럼프 행정부가 레드크로스 본부를 대통령 라이브러리 기반에 매각하기로 했다는 사실이 보도됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-51a522948cb1b69ba785ccf4",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
+      "originalTitle": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "published": "2026-12-23 08:41 KST",
+      "date": "2026-12-23",
+      "section": "세계",
+      "title": "트럼프, 화이트하우스 근처 역사적 부동산을 라이브러리 기금회에 팔기로 합의",
+      "lead": "트럼프가 화이트하우스 근처 역사적 부동산을 라이브러리 기금회에 팔기로 합의했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1a34b8e528b54578e9edacf1",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cmn003y2p407o",
+      "originalTitle": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "published": "2026-12-23 07:17 KST",
+      "date": "2026-12-23",
+      "section": "세계",
+      "title": "이스라엘 신임 총리 이젠코트, 트럼프와 첫 만남",
+      "lead": "이스라엘의 신임 총리 이젠코트가 플로리다로 출발해 도널드 트럼프와의 관계를 결정짓는 첫 만남을 가진다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ab9c968c9cde275064db2acd",
+      "source": "DW",
+      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "published": "2026-12-23 05:41 KST",
+      "date": "2026-12-23",
+      "section": "세계",
+      "title": "가자 평화 조치위원회, 정치적 갈등으로 인해 정지",
+      "lead": "트럼프의 20점 평화 조치 계획이 가자 지역의 평화 조치 과정을 제시하지만, 실현에는 보안과 행정적 장애가 존재한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d0afe0800c4e2333b2b3391e",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cw0740mk59ydo",
+      "originalTitle": "Why TV prices are beating inflation",
+      "published": "2026-12-23 09:01 KST",
+      "date": "2026-12-23",
+      "section": "금융 / 경제",
+      "title": "TV 가격이 인플레이션을 초월하는 이유",
+      "lead": "대부분의 물가가 상승하는 가운데 텔레비전은 더 나은 가치를 제공하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-87a3f7e0f60ba856336e7ddf",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cxm224ey379lo",
+      "originalTitle": "Share Energy set to increase electricity prices by 21%",
+      "published": "2026-12-23 06:37 KST",
+      "date": "2026-12-23",
+      "section": "금융 / 경제",
+      "title": "Share Energy, 전력가격 21% 상승 예고",
+      "lead": "공급업체인 Share Energy는 전력 유통 비용 상승을 더 이상 흡수할 수 없다고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-aba454d97079b6efaa85ba33",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "originalTitle": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "published": "2026-12-22 21:00 KST",
+      "date": "2026-12-22",
+      "section": "금융 / 경제",
+      "title": "금이 2013년 이후 최악의 해를 보일 전망",
+      "lead": "금은 1월 1일 이후 약 17% 하락하며 2013년 이후 가장 나쁜 연도를 보일 전망에 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1d7dfe18d31aceac136c46a8",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1",
+      "originalTitle": "Tech Life",
+      "published": "2026-12-23 07:30 KST",
+      "date": "2026-12-23",
+      "section": "테크 / IT",
+      "title": "국제 전문가들이 AI 위기 대응을 테스트한다",
+      "lead": "국제 전문가들이 AI 위기 대응을 테스트한다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e6d41fa48584164d1a1bebf5",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
+      "originalTitle": "I gave my 10-year-old a CD player. It made her see music in a different light",
+      "published": "2026-12-23 05:15 KST",
+      "date": "2026-12-23",
+      "section": "테크 / IT",
+      "title": "10세 딸에게 CD 플레이어를 주며 음악을 새롭게 이해하게 만든다",
+      "lead": "10세 딸에게 CD 플레이어를 주며 음악을 새롭게 이해하게 만든다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e7fd8ba43d6e1deca7e42781",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+      "originalTitle": "Federal government joins states for first time in lawsuit against Roblox",
+      "published": "2026-12-23 04:24 KST",
+      "date": "2026-12-23",
+      "section": "테크 / IT",
+      "title": "미국 정부, 유타와 펜실베이니아와 함께 로블록스에 소송 제기",
+      "lead": "유타와 펜실베이니아가 로블록스 개발사에 대해 아이들이 성범죄자에게 악용되고 부모들이 게임의 위험성에 대해 오해하고 있다고 소송을 제기했다.",
       "format": "brief",
       "importance": null
     }
