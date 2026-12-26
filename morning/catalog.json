@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-26",
+      "releaseAt": "2026-12-26T09:33:44+09:00",
+      "preparedAt": "2026-12-26T09:32:05+09:00",
+      "generated": "2026년 12월 26일 09:33 KST",
+      "summary": "국가 당국이 여행자들의 이름, 생년월일, 여권 정보가 유출된 대규모 데이터 유출 사건을 조사하고 있다. 키يف 시장 바이탈리 클리츠코는 도시에서 폭발을 보고 시민들에게 숨을 쉬는 것을 권고했다. 트럼프가 해당 법안이 '대규모 무역전쟁과 더 나쁘게' 이어질 것이라고 인정했다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-835f178ef15e54290fa5deb9",
+          "news-a7c3339a37df1ed2538fa311",
+          "news-f889138fbbed67771aa8d85d",
+          "news-606e391d4766e95343170cfa"
+        ],
+        "us_politics": [
+          "news-e9e9fd645e8e54f8120ab95f",
+          "news-439083a4ff115fd149cadf6a",
+          "news-c5ca58721e913873570489ad"
+        ],
+        "world": [
+          "news-864f64ef19c11257326f6100",
+          "news-2ebff8583549e709e5900a85",
+          "news-08cc2cce6049e9bf99d69ad2"
+        ],
+        "finance": [
+          "news-003cda2b6ec09286ca3f9de9",
+          "news-a0333dc13744c31c72a5f350"
+        ],
+        "tech": [
+          "news-5c4cfd982cd45d72439d683e",
+          "news-e8798151830f2f1b1be8c80d",
+          "news-1dce243a58a6011ec85c0765"
+        ]
+      },
+      "internationalCount": 1
+    },
+    {
       "date": "2026-12-25",
       "releaseAt": "2026-12-25T09:45:28+09:00",
       "preparedAt": "2026-12-25T09:40:52+09:00",
@@ -4518,6 +4556,205 @@
       "section": "테크 / IT",
       "title": "메타 스마트글라스 판매, 네덜란드에서 금지되나",
       "lead": "메타는 네덜란드에서 스마트글라스 판매 금지 결정에 대해 보상소송을 제기하며, 해당 결정이 제품과 개인정보 보호에 대한 오해를 기반으로 했다고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-835f178ef15e54290fa5deb9",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "originalTitle": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "published": "2026-12-26 01:09 KST",
+      "date": "2026-12-26",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "가정용 인공지능 공격으로 86만 명의 여행자 데이터 유출 의심",
+      "lead": "국가 당국이 여행자들의 이름, 생년월일, 여권 정보가 유출된 대규모 데이터 유출 사건을 조사하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a7c3339a37df1ed2538fa311",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/others/20261226/koreas-esports-industry-grows-but-teams-struggle-financially",
+      "originalTitle": "Korea's esports industry grows, but teams struggle financially",
+      "published": "2026-12-26 09:32 KST",
+      "date": "2026-12-26",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국 게임산업 확대되나, 팀들 재정 어려움 지속",
+      "lead": "한국의 게임산업이 지속적으로 성장하고 있지만 팀들이 재정적으로 어려움을 겪고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f889138fbbed67771aa8d85d",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261226/3-korean-winter-escapes-you-can-reach-by-train",
+      "originalTitle": "3 Korean winter escapes you can reach by train",
+      "published": "2026-12-26 09:32 KST",
+      "date": "2026-12-26",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "3개의 한국 겨울 여행지, 기차로 쉽게 도착 가능",
+      "lead": "한국철도공사(KORAIL)는 외국 관광객들이 겨울에 서울을 벗어나 여행할 수 있는 3개의 겨울 여행지를 추천했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-606e391d4766e95343170cfa",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261226000500315",
+      "originalTitle": "Top headlines in major S. Korean newspapers",
+      "published": "2026-12-26 09:09 KST",
+      "date": "2026-12-26",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "대한민국 주요 언론사 최신 뉴스 헤드라인",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e9e9fd645e8e54f8120ab95f",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "originalTitle": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+      "published": "2026-12-26 01:49 KST",
+      "date": "2026-12-26",
+      "section": "미국 정치",
+      "title": "헤그세스, 동성애와 인종 차별 발언 기록이 있는 히긴스를 종교 사무국장으로 임명",
+      "lead": "국방장관 헤그세스가 동성애와 인종 차별 발언 기록이 있는 기독교 활동가인 랜시 히긴스를 패트 엘리스 신설 종교 사무국장으로 임명했다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-439083a4ff115fd149cadf6a",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "originalTitle": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+      "published": "2026-12-25 21:00 KST",
+      "date": "2026-12-25",
+      "section": "미국 정치",
+      "title": "이프스틴 스캔들, 2027년에도 지속되나",
+      "lead": "정치와 법적 전문가들은 입법이 통과된 후 투표자들이 구체적인 결과를 원할 것이라고 말한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c5ca58721e913873570489ad",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "originalTitle": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "published": "2026-12-25 19:56 KST",
+      "date": "2026-12-25",
+      "section": "미국 정치",
+      "title": "트럼프, 중국이 고급 미국 컴퓨터 챠이스에 접근을 제한하는 법안을 서명할 것 주장",
+      "lead": "트럼프 정부는 중국이 고급 미국 컴퓨터 챠이스에 접근을 제한하는 법안을 서명할 것이라고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-864f64ef19c11257326f6100",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
+      "originalTitle": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "published": "2026-12-26 08:21 KST",
+      "date": "2026-12-26",
+      "section": "세계",
+      "title": "러시아, 크리스마스 평화 협정 종료 후 키يف에 미사일 공격 발사",
+      "lead": "키يف 시장 바이탈리 클리츠코는 도시에서 폭발을 보고 시민들에게 숨을 쉬는 것을 권고했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2ebff8583549e709e5900a85",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+      "originalTitle": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "published": "2026-12-26 06:15 KST",
+      "date": "2026-12-26",
+      "section": "세계",
+      "title": "미국 폭풍으로 북동부 지역 수천 명 무전, 크리스마스 날 항공편 지연 및 취소",
+      "lead": "북동부 지역이 가장 심각한 피해를 입었으며, 현재까지 2,700개 이상의 항공편이 지연되고 400개가 취소됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-08cc2cce6049e9bf99d69ad2",
+      "source": "DW",
+      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Saudi pop music is thriving — but for the right reasons?",
+      "published": "2026-12-26 03:30 KST",
+      "date": "2026-12-26",
+      "section": "세계",
+      "title": "사우디 팝 음악의 번영 — 그러나 올바른 이유일까?",
+      "lead": "사우디 아라비아의 음악계는 비전 2030 정책 아래 국가의 재정 지원을 받으며 크게 발전하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-003cda2b6ec09286ca3f9de9",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
+      "originalTitle": "China warns of global economic chaos over US chip law",
+      "published": "2026-12-25 23:01 KST",
+      "date": "2026-12-25",
+      "section": "금융 / 경제",
+      "title": "중국, 미국 반도체법으로 발생할 수 있는 글로벌 경제 혼란 경고",
+      "lead": "트럼프가 해당 법안이 '대규모 무역전쟁과 더 나쁘게' 이어질 것이라고 인정했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a0333dc13744c31c72a5f350",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cqn447klkwgdo",
+      "originalTitle": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "published": "2026-12-25 16:52 KST",
+      "date": "2026-12-25",
+      "section": "금융 / 경제",
+      "title": "인도맨 주교, 크리스마스가 희망을 넘어서는 가능성을 보여준다",
+      "lead": "인도맨 주교 트리시아 힐라스는 크리스마스가 미래에 대한 희망의 메시지를 담고 있다고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5c4cfd982cd45d72439d683e",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "originalTitle": "German voice actors who fear being dubbed out of existence by AI",
+      "published": "2026-12-26 09:15 KST",
+      "date": "2026-12-26",
+      "section": "테크 / IT",
+      "title": "독일 음성 연기자, AI로 대체될까 봐 걱정",
+      "lead": "수백 명의 드라마 음성 연기자가 AI로 대체될 수 있다는 우려를 제기하며 계약에 반대하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e8798151830f2f1b1be8c80d",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "originalTitle": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "published": "2026-12-26 00:10 KST",
+      "date": "2026-12-26",
+      "section": "테크 / IT",
+      "title": "영국 왕실, AI의 인간적 가치를 잊게 하지 말라고 경고",
+      "lead": "영국의 찰스 왕이 인공지능이 '매우 큰 이익과도 함께 큰 해를 줄 수 있다'고 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1dce243a58a6011ec85c0765",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "originalTitle": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "published": "2026-12-25 21:00 KST",
+      "date": "2026-12-25",
+      "section": "테크 / IT",
+      "title": "플로팅 드론, UV 빛으로 미국 호수에서 위험한 조류 제거",
+      "lead": "플로팅 드론이 오하이오 북부 호수에서 조류 번식을 제거하고 있다",
       "format": "brief",
       "importance": null
     }
