@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-27",
+      "releaseAt": "2026-12-27T09:01:27+09:00",
+      "preparedAt": "2026-12-27T08:59:43+09:00",
+      "generated": "2026년 12월 27일 09:01 KST",
+      "summary": "한국의 독특한 요리 전통이 점점 유지되기 어려워지고 있다. 리오트 경찰이 텔 아비브의 주요 고속도로에 진입한 수백 명의 시민들이 막을 뚫고 들어오자 스타인 그랜드를 사용했다. 영국 전역의 모든 유통지점에서의 고객 수는 전년 대비 11% 감소했다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-0ee94c625516c4b2eb8af8c6",
+          "news-ebb070ef1493ce48e770acae",
+          "news-9eae4aa9f34a3f6f52c2344c",
+          "news-2439ccea8a78c88fc0bdf92a"
+        ],
+        "us_politics": [
+          "news-832c04157f61bd250378c409",
+          "news-37ffbd80e8709e42b34cc188",
+          "news-99145e09b55e9371fa693b85"
+        ],
+        "world": [
+          "news-86641b7225231a908ff570f3",
+          "news-3ceb57768070587594267d2f",
+          "news-364983f72e8907b196bb57c8"
+        ],
+        "finance": [
+          "news-8d452dac8412e412ca4cee60",
+          "news-a874784deb6c21bd12e68501",
+          "news-5248b9c0a44a36e07c870f3c"
+        ],
+        "tech": [
+          "news-cfc83055cb3237569d07e221",
+          "news-b982bb9c2e747514f9a49c02"
+        ]
+      },
+      "internationalCount": 1
+    },
+    {
       "date": "2026-12-26",
       "releaseAt": "2026-12-26T09:33:44+09:00",
       "preparedAt": "2026-12-26T09:32:05+09:00",
@@ -4755,6 +4793,205 @@
       "section": "테크 / IT",
       "title": "플로팅 드론, UV 빛으로 미국 호수에서 위험한 조류 제거",
       "lead": "플로팅 드론이 오하이오 북부 호수에서 조류 번식을 제거하고 있다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-0ee94c625516c4b2eb8af8c6",
+      "source": "BBC Asia",
+      "url": "https://www.bbc.com/news/articles/ck987736p3v4o",
+      "originalTitle": "Korean food is having a global moment - but is struggling at home",
+      "published": "2026-12-27 08:05 KST",
+      "date": "2026-12-27",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "한국 음식, 글로벌 트렌드로 떠오르나 국내에서는 어려움",
+      "lead": "한국의 독특한 요리 전통이 점점 유지되기 어려워지고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ebb070ef1493ce48e770acae",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/lifestyle/20261227/global-influence-of-korean-pop-culture-expands-into-heritage-tourism-in-2026",
+      "originalTitle": "Global influence of Korean pop culture expands into heritage, tourism in 2026",
+      "published": "2026-12-27 08:57 KST",
+      "date": "2026-12-27",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국 팝문화, 2026년 문화유산과 관광 분야로 확장",
+      "lead": "한국 문화가 2026년 K팝, 영화, 드라마를 넘어 문화유산과 관광 분야로 그 영향력을 넓히고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-9eae4aa9f34a3f6f52c2344c",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261227/from-trial-to-trial-ex-president-gets-life-sentence-chief-justice-impeached",
+      "originalTitle": "From trial to trial: ex-president gets life sentence, chief justice impeached",
+      "published": "2026-12-27 08:57 KST",
+      "date": "2026-12-27",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "이전 대통령, 반란 혐의로 생애형형사처분, 대법원 장관 불복",
+      "lead": "이전 대통령 윤석열이 반란 혐의로 생애형형사처분을 받았다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2439ccea8a78c88fc0bdf92a",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261222005500320",
+      "originalTitle": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
+      "published": "2026-12-27 07:00 KST",
+      "date": "2026-12-27",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국 주식 시장, 2026년 높은 수준으로 반등",
+      "lead": "한국 주식 시장이 예전보다 높은 수준으로 거래됐다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-832c04157f61bd250378c409",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "originalTitle": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "published": "2026-12-27 07:47 KST",
+      "date": "2026-12-27",
+      "section": "미국 정치",
+      "title": "트럼프, 쿠바에 대한 군사적 조치 가능성을 시사하며 미국 하원 의원들 사이에서 경고",
+      "lead": "트럼프가 크리스마스 Eve에 쿠바에 대한 군사적 조치 가능성을 시사하자, 양당 의원들이 전쟁이 국회 승인 없이 이루어지면 불법이라고 경고했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-37ffbd80e8709e42b34cc188",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "originalTitle": "Three people die in ICE custody in December, marking grim record",
+      "published": "2026-12-27 07:44 KST",
+      "date": "2026-12-27",
+      "section": "미국 정치",
+      "title": "3명, 12월 ICE 감시 중 사망으로 2026년 미국 이민 감금 사망 최다 기록",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-99145e09b55e9371fa693b85",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+      "originalTitle": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+      "published": "2026-12-26 21:38 KST",
+      "date": "2026-12-26",
+      "section": "미국 정치",
+      "title": "미드테리미스 후 JD 반스, 트럼프와 함께 2028년 전략에 빛을 보인다",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-86641b7225231a908ff570f3",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
+      "originalTitle": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+      "published": "2026-12-27 08:50 KST",
+      "date": "2026-12-27",
+      "section": "세계",
+      "title": "나타냐우를 지지하는 시위대, 이스라엘 경찰과 충돌 31명 부상",
+      "lead": "리오트 경찰이 텔 아비브의 주요 고속도로에 진입한 수백 명의 시민들이 막을 뚫고 들어오자 스타인 그랜드를 사용했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-3ceb57768070587594267d2f",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go",
+      "originalTitle": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "published": "2026-12-27 08:06 KST",
+      "date": "2026-12-27",
+      "section": "세계",
+      "title": "한국 음식이 전국에서 사라지고 있다 - BBC가 요리해보며 이유를 밝히기",
+      "lead": "BBC의 재크 쿨은 전통 식당이 점점 사라지고 있는 이유를 설명하며 한국 요리를 만든다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-364983f72e8907b196bb57c8",
+      "source": "DW",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Mada Masr case puts press freedom on trial in Egypt",
+      "published": "2026-12-27 03:59 KST",
+      "date": "2026-12-27",
+      "section": "세계",
+      "title": "에그립에서 독립 미디어에 대한 억압이 심화되나",
+      "lead": "에그립 정부는 독립 미디어인 마다 마스르 포털의 운영을 금지하고, 린아 아타라의 징역형을 선고하며, 언론인들을 테러 혐의로 고소하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-8d452dac8412e412ca4cee60",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cvy00939y8ydo",
+      "originalTitle": "Boxing Day sales footfall down 11% year on year",
+      "published": "2026-12-27 03:08 KST",
+      "date": "2026-12-27",
+      "section": "금융 / 경제",
+      "title": "박스데이 판매 고객 수, 전년 대비 11% 감소",
+      "lead": "영국 전역의 모든 유통지점에서의 고객 수는 전년 대비 11% 감소했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a874784deb6c21bd12e68501",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+      "originalTitle": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "published": "2026-12-27 01:45 KST",
+      "date": "2026-12-27",
+      "section": "금융 / 경제",
+      "title": "박스데이 판매가 과거만큼 인기 있는가?",
+      "lead": "BBC 비즈니스 보도자 벤 킹이 올해 박스데이 판매가 저조한 고가스 매출 예측과 맞물려 어떤 요인이 작용하고 있는지 살펴본다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5248b9c0a44a36e07c870f3c",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "originalTitle": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "published": "2026-12-26 22:00 KST",
+      "date": "2026-12-26",
+      "section": "금융 / 경제",
+      "title": "AI가 왜 아무도 쓰지 않는가? | 에도르도 포터",
+      "lead": "인공지능의 기능은 놀라운 수준이며 빠르게 발전하고 있지만, 기술을 개발한 테크 브로들이 인간을 경시하는 태도를 보이는 데로 인해 일반인들이 신뢰하지 못하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-cfc83055cb3237569d07e221",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+      "originalTitle": "The year the big tech backlash got real",
+      "published": "2026-12-27 01:00 KST",
+      "date": "2026-12-27",
+      "section": "테크 / IT",
+      "title": "대규모 테크 반발이 현실화된 2026년",
+      "lead": "테크 산업의 리더들은 소송과 반테크 중간 선거의 영향으로 정치적으로 재조정되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b982bb9c2e747514f9a49c02",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "originalTitle": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+      "published": "2026-12-27 00:00 KST",
+      "date": "2026-12-27",
+      "section": "테크 / IT",
+      "title": "50대 이상 인플루언서, 패션과 뷰티 브랜드의 핫한 선택으로 부상",
+      "lead": "패션과 뷰티 브랜드들이 소셜미디어에서 큰 팔로워를 가진 50대 이상 여성 인플루언서를 활용하고 있다.",
       "format": "brief",
       "importance": null
     }
