@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-28",
+      "releaseAt": "2026-12-28T09:16:19+09:00",
+      "preparedAt": "2026-12-28T09:13:21+09:00",
+      "generated": "2026년 12월 28일 09:16 KST",
+      "summary": "이재명 대통령의 만족도가 5주 만에 처음으로 상승해 31.6%에 달했다. 지난 48시간 동안 지역에서 최소 12명이 사망했다. 트럼프는 법안이 미국과 중국의 관계를 해칠 수 있다고 말했지만, 서명하지 않겠다고 밝혔다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-580e93aa4cf6ade342542d46",
+          "news-d5651a2b6d86c6a64de45e18",
+          "news-d449a1cfba9518dd2446729e"
+        ],
+        "us_politics": [
+          "news-bb7cea3277bea4edafdb4505",
+          "news-594c9c136cbbc684f7a3535a",
+          "news-66abf089fa6ed3b408c0097a"
+        ],
+        "world": [
+          "news-347f1861d81614a1630d6151",
+          "news-acb3eacfabd592799d6d74ab",
+          "news-22263161587837287755c5fd"
+        ],
+        "finance": [
+          "news-26467b8150c2cccf669763e3",
+          "news-82e4f4fb71c1c809dd731abe",
+          "news-4d4023a51b58a7a9c9f25339"
+        ],
+        "tech": [
+          "news-5e07d0f88956196e6caf2c07",
+          "news-3389f4b1f16adbeb45625a54"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2026-12-27",
       "releaseAt": "2026-12-27T09:01:27+09:00",
       "preparedAt": "2026-12-27T08:59:43+09:00",
@@ -4992,6 +5029,191 @@
       "section": "테크 / IT",
       "title": "50대 이상 인플루언서, 패션과 뷰티 브랜드의 핫한 선택으로 부상",
       "lead": "패션과 뷰티 브랜드들이 소셜미디어에서 큰 팔로워를 가진 50대 이상 여성 인플루언서를 활용하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-580e93aa4cf6ade342542d46",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/defense/20261228/lees-approval-rating-rebounds-for-1st-time-in-5-weeks-to-316-poll",
+      "originalTitle": "Lee's approval rating rebounds for 1st time in 5 weeks to 31.6%: poll",
+      "published": "2026-12-28 09:12 KST",
+      "date": "2026-12-28",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "이재명 대통령 만족도 5주 만에 처음 상승, 31.6%",
+      "lead": "이재명 대통령의 만족도가 5주 만에 처음으로 상승해 31.6%에 달했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d5651a2b6d86c6a64de45e18",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261228/lee-rejects-main-oppositions-claim-of-tyranny-over-public-institution-relocation",
+      "originalTitle": "Lee rejects main opposition's claim of 'tyranny' over public institution relocation",
+      "published": "2026-12-28 09:12 KST",
+      "date": "2026-12-28",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "이 정부, 공공기관 이전 결정에 반대당해도 타당성 주장",
+      "lead": "이재명 대통령이 주요 반대당의 '타이런디' 주장에 반박하며 공공기관 이전을 균형 잡힌 국가 발전을 위한 조치로 정당화",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d449a1cfba9518dd2446729e",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261228001200320",
+      "originalTitle": "Seoul shares open lower on year-end dividend cutoff",
+      "published": "2026-12-28 09:05 KST",
+      "date": "2026-12-28",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울증권지수, 배당금 결제 기한에 따라 하락 오픈",
+      "lead": "서울 증권시장이 배당금 결제 기한에 따라 월요일 오픈 시 하락",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-bb7cea3277bea4edafdb4505",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+      "originalTitle": "What are the Trump administration's goals with Cuba?",
+      "published": "2026-12-28 07:01 KST",
+      "date": "2026-12-28",
+      "section": "미국 정치",
+      "title": "트럼프 행정부, 쿠바 정책의 목표는 무엇인가",
+      "lead": "트럼프 행정부의 쿠바 정책 목표에 대한 논의가 워싱턴에서 활발히 진행되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-594c9c136cbbc684f7a3535a",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "originalTitle": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "published": "2026-12-28 06:47 KST",
+      "date": "2026-12-28",
+      "section": "미국 정치",
+      "title": "트럼프",
+      "lead": "트럼프는 쿠바가 드론과 미사일을 더 많이 구축하고 있다고 주장하며, 이에 대해 미국 하원 의원들과의 통화에서 강한 반응을 보였다고 보도됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-66abf089fa6ed3b408c0097a",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "originalTitle": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "published": "2026-12-28 06:12 KST",
+      "date": "2026-12-28",
+      "section": "미국 정치",
+      "title": "미국 군사 연습 근접, 트럼프에 쿠바에 대한 공격 경고",
+      "lead": "미국 군사가 쿠바 근처에서 연습을 진행하고 있으며, 쿠바 대통령 미겔 디아스 캄엘은 자신의 국가가 포기하지 않겠다고 강조했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-347f1861d81614a1630d6151",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+      "originalTitle": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "published": "2026-12-28 07:37 KST",
+      "date": "2026-12-28",
+      "section": "세계",
+      "title": "히말라야 지역에서 기록적인 눈과 비로 산사태 위협",
+      "lead": "지난 48시간 동안 지역에서 최소 12명이 사망했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-acb3eacfabd592799d6d74ab",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cv5yye85lrrro",
+      "originalTitle": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "published": "2026-12-28 06:55 KST",
+      "date": "2026-12-28",
+      "section": "세계",
+      "title": "카메로니 스타디움에서 티아콜라 콘서트 전 크로스 발생, 20명 이상 사망",
+      "lead": "입장구에서 사람들이 밀리면서 몇 명이 떨어지고 밀려나는 사고가 발생했다고 지켜보는 사람들이 말한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-22263161587837287755c5fd",
+      "source": "DW",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Serbia's student movement declares victory in presidential election",
+      "published": "2026-12-28 05:31 KST",
+      "date": "2026-12-28",
+      "section": "세계",
+      "title": "Serbia의 학생 운동, 대통령 선거 승리 선포",
+      "lead": "화학 교수 라도미르 사이치가 세 명의 후보자 중에서 대통령 선거에서 승리할 것으로 예상됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-26467b8150c2cccf669763e3",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "published": "2026-12-28 07:57 KST",
+      "date": "2026-12-28",
+      "section": "금융 / 경제",
+      "title": "트럼프, AI 칩 수출 제한 법안에 서명하지 않겠다고 밝히지만 중국 관계 손상 우려",
+      "lead": "트럼프는 법안이 미국과 중국의 관계를 해칠 수 있다고 말했지만, 서명하지 않겠다고 밝혔다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-82e4f4fb71c1c809dd731abe",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c3qjjvvqk0zqo",
+      "originalTitle": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "published": "2026-12-28 04:16 KST",
+      "date": "2026-12-28",
+      "section": "금융 / 경제",
+      "title": "영국 북부 및 스코틀랜드로의 철도 서비스가 매우 혼잡해 지연 우려",
+      "lead": "영국 북부 및 스코틀랜드로의 철도 서비스에서 심각한 지연이 발생할 수 있다고 경고받고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4d4023a51b58a7a9c9f25339",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "originalTitle": "Western public opinion towards AI defined by distrust, survey finds",
+      "published": "2026-12-26 17:08 KST",
+      "date": "2026-12-26",
+      "section": "금융 / 경제",
+      "title": "서양 공공의 인공지능 태도, 불신이 중심이다",
+      "lead": "서양 유럽인과 미국인들은 인공지능에 대해 심각한 불신을 보이며, 기술 개발 기업에 대한 깊은 불신을 갖고 있으며, 더 엄격한 규제와 느린 발전을 요구하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5e07d0f88956196e6caf2c07",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "originalTitle": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "published": "2026-12-27 23:00 KST",
+      "date": "2026-12-27",
+      "section": "테크 / IT",
+      "title": "AI 악몽을 릴렉스로 이겨내는 만화적 선언",
+      "lead": "AI의 미래가 불가피하다는 주장이 오랫동안 지속되어 왔다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-3389f4b1f16adbeb45625a54",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+      "originalTitle": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+      "published": "2026-12-27 19:00 KST",
+      "date": "2026-12-27",
+      "section": "테크 / IT",
+      "title": "데롱히 스틸로사 EC230 커피 머신 리뷰, 놀라운 가격과 탁월한 성능",
+      "lead": "가격이 저렴하고, 소형이며 기능적인 데롱히 스틸로사 EC230 커피 머신이 가정에서 에스프레소를 즐기기 위한 최적의 첫 단계가 된다",
       "format": "brief",
       "importance": null
     }
