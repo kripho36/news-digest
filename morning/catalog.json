@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-29",
+      "releaseAt": "2026-12-29T12:16:01+09:00",
+      "preparedAt": "2026-12-29T12:12:41+09:00",
+      "generated": "2026년 12월 29일 12:16 KST",
+      "summary": "삼성전자는 2027년 라스베이거스에서 열리는 씨에스에이(CES)에서 자체적으로 지원한 15개 스타트업의 기술을 소개할 예정이다. 미국, 쿠바에 미사일 공격…트럼프. 소비자는 반품, 교환 또는 환불을 위한 권리가 있지만, 상점들은 크리스마스 시즌에 더 많은 지원을 제공하기도 한다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-b820849fa5a1c1dba9c05418",
+          "news-c605c85ccb2670c7228a3c35",
+          "news-e2acc4a0b6f3d80fbfe14c9d"
+        ],
+        "us_politics": [
+          "news-76c367c5b06b202083b7f9e1",
+          "news-c513b68a37b1bae2a8aa25c9",
+          "news-56bdfa13b8247d606d01ca58"
+        ],
+        "world": [
+          "news-78c9cd6d146ccf190af927ac",
+          "news-955b32323c12ce22576834dd",
+          "news-9f578b106a9bbc0bcab6d28e"
+        ],
+        "finance": [
+          "news-05f6ccc848e769dae854ba44",
+          "news-e34c112460df62dfd7a64cb4"
+        ],
+        "tech": [
+          "news-a53c6410bce5d964db4ecc87",
+          "news-163abb019cb668a436ee0c73",
+          "news-9ecd548ba96bddec3baf105f"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2026-12-28",
       "releaseAt": "2026-12-28T09:16:19+09:00",
       "preparedAt": "2026-12-28T09:13:21+09:00",
@@ -5214,6 +5251,191 @@
       "section": "테크 / IT",
       "title": "데롱히 스틸로사 EC230 커피 머신 리뷰, 놀라운 가격과 탁월한 성능",
       "lead": "가격이 저렴하고, 소형이며 기능적인 데롱히 스틸로사 EC230 커피 머신이 가정에서 에스프레소를 즐기기 위한 최적의 첫 단계가 된다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b820849fa5a1c1dba9c05418",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261229/samsung-to-showcase-15-startups-at-ces-2027",
+      "originalTitle": "Samsung to showcase 15 startups at CES 2027",
+      "published": "2026-12-29 12:12 KST",
+      "date": "2026-12-29",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "삼성, 2027년 씨에스에이 쇼케이스에서 15개 스타트업 소개",
+      "lead": "삼성전자는 2027년 라스베이거스에서 열리는 씨에스에이(CES)에서 자체적으로 지원한 15개 스타트업의 기술을 소개할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c605c85ccb2670c7228a3c35",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261229/musinsa-standard-plans-40-new-stores-in-korea-other-asian-markets",
+      "originalTitle": "Musinsa Standard plans 40 new stores in Korea, other Asian markets",
+      "published": "2026-12-29 12:12 KST",
+      "date": "2026-12-29",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "무신사 스탠다드, 한국 및 동남아 40개 매장 오픈 계획",
+      "lead": "무신사 스탠다드는 내년에 한국과 동남아 등에서 약 40개 매장을 오픈할 계획이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e2acc4a0b6f3d80fbfe14c9d",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261229002500320",
+      "originalTitle": "Regional GDP up 4.4 pct in 2025 on gains in manufacturing, services",
+      "published": "2026-12-29 12:00 KST",
+      "date": "2026-12-29",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "지역 GDP 2025년 기준 4.4% 성장, 제조업·서비스업 성장에 힘입어",
+      "lead": "한국의 지역 국내총생산(GRDP)이 2025년 기준 4.4% 성장했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-76c367c5b06b202083b7f9e1",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+      "originalTitle": "Meet the first Hmong American elected to statewide office in the U.S.",
+      "published": "2026-12-29 09:45 KST",
+      "date": "2026-12-29",
+      "section": "미국 정치",
+      "title": "미국에서 최초의 희몽인 미국인 지자체장 선출",
+      "lead": "위스콘신의 새 주 재정장은 희몽 이민자들의 자녀로, 주의 수십억 달러의 신용자금을 관리하는 데 빠르게 성과를 내고 있다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c513b68a37b1bae2a8aa25c9",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "originalTitle": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "published": "2026-12-29 09:42 KST",
+      "date": "2026-12-29",
+      "section": "미국 정치",
+      "title": "트럼프",
+      "lead": "트럼프 정부가 쿠바에 대한 공격을 계속할 가능성을 시사하며, 쿠바 정부를 무너뜨리려는 움직임을 시사했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-56bdfa13b8247d606d01ca58",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/audio/2026/dec/29/us-launches-unprovoked-attack-on-cuba-what-happens-next-full-story-podcast",
+      "originalTitle": "US launches ‘unprovoked’ attack on Cuba: what happens next? – Full Story podcast",
+      "published": "2026-12-29 09:25 KST",
+      "date": "2026-12-29",
+      "section": "미국 정치",
+      "title": "미국, 쿠바에 '무반대' 공격 시작…다음엔 무엇이 벌어질까? – 완전한 스토리 포스트",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-78c9cd6d146ccf190af927ac",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+      "originalTitle": "Why has the US struck Cuba and what do we know so far?",
+      "published": "2026-12-29 11:58 KST",
+      "date": "2026-12-29",
+      "section": "세계",
+      "title": "미국, 쿠바에 미사일 공격…트럼프",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-955b32323c12ce22576834dd",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/ckwy99w40rrjo",
+      "originalTitle": "How Canada is turning its cultural hits into a soft power play",
+      "published": "2026-12-29 09:08 KST",
+      "date": "2026-12-29",
+      "section": "세계",
+      "title": "캐나다, 문화적 성공을 통해 부드러운 지배력 강화",
+      "lead": "캐나다의 이야기 전달자들이 2026년에 문화적 우위를 차지하며 국가의 자주성을 주장했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-9f578b106a9bbc0bcab6d28e",
+      "source": "DW",
+      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Why South Korea's students have lost faith in another leader",
+      "published": "2026-12-29 02:38 KST",
+      "date": "2026-12-29",
+      "section": "세계",
+      "title": "한국 학생들, 경제 어려움과 사법 독립 문제로 또 다른 지도자에 불신 표현",
+      "lead": "경제 어려움과 사법 독립 문제에 대한 우려가 한국 학생들의 반발을 이끌고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-05f6ccc848e769dae854ba44",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
+      "originalTitle": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "published": "2026-12-28 18:25 KST",
+      "date": "2026-12-28",
+      "section": "금융 / 경제",
+      "title": "'나는 10번 사이즈가 아니야!' - 크리스마스 선물 반품 권리",
+      "lead": "소비자는 반품, 교환 또는 환불을 위한 권리가 있지만, 상점들은 크리스마스 시즌에 더 많은 지원을 제공하기도 한다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e34c112460df62dfd7a64cb4",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+      "originalTitle": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "published": "2026-12-28 12:37 KST",
+      "date": "2026-12-28",
+      "section": "금융 / 경제",
+      "title": "원문 제목 · Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-a53c6410bce5d964db4ecc87",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/cm8e00xw37lno",
+      "originalTitle": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "published": "2026-12-29 10:44 KST",
+      "date": "2026-12-29",
+      "section": "테크 / IT",
+      "title": "VR 안경, 새 Xbox 및 116인치 TV 등 2027년에 출시될 5대 기기",
+      "lead": "2027년에 출시될 VR 안경, 새 Xbox, 116인치 TV 등 5대 기기들이 소개된다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-163abb019cb668a436ee0c73",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "originalTitle": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "published": "2026-12-28 23:35 KST",
+      "date": "2026-12-28",
+      "section": "테크 / IT",
+      "title": "원문 제목 · Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-9ecd548ba96bddec3baf105f",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "originalTitle": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "published": "2026-12-28 23:15 KST",
+      "date": "2026-12-28",
+      "section": "테크 / IT",
+      "title": "2026년, 비트코인의 화제가 사라졌나?",
+      "lead": "비트코인은 금융 환경이 좋았던 2026년에도 달러 기준으로 거의 절반의 가치를 잃었다.",
       "format": "brief",
       "importance": null
     }
