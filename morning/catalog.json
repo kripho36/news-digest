@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-30",
+      "releaseAt": "2026-12-30T10:36:40+09:00",
+      "preparedAt": "2026-12-30T10:33:56+09:00",
+      "generated": "2026년 12월 30일 10:36 KST",
+      "summary": "대한민국의 국회의회에서 해군 부대의 운영 범위를 오만 남쪽 해역으로 확대하기 위한 결의안이 통과됐다. 유엔 사무총장 앙토니오 구테르레스는 미국의 공격이 국제법을 위반했다고 비판했다. 할인 유통사 페인드스트레처는 채권자들로부터 10일의 기간을 갖게 되었으며, 새로운 소유자 찾기 노력이 계속되고 있다.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-87d1b7eaabb5fc915da6e7a6",
+          "news-d1707b465ccfc07d2c527edd",
+          "news-89357328e58e54feb62b82d1",
+          "news-db8a31614856c3df861a3732",
+          "news-786b728aead92bdb5a760e95"
+        ],
+        "us_politics": [
+          "news-420f568bc54a3fd36c289ec0",
+          "news-ce527113c4a16177e2fb5c4c",
+          "news-fc4705c04a0fc5b753d66455"
+        ],
+        "world": [
+          "news-45f05a2824e8efcf8fa3cbfd",
+          "news-490dcbcd267677f5f18b9623",
+          "news-b5d418521aaeb123e753b535"
+        ],
+        "finance": [
+          "news-4211c0c9f3411fb8e40c091a",
+          "news-5f13c5519aa7dc9757c0daf9"
+        ],
+        "tech": [
+          "news-bec81f185ab20152752c0ffa",
+          "news-c2d57aacef19be930f74a7a4"
+        ]
+      },
+      "internationalCount": 2
+    },
+    {
       "date": "2026-12-29",
       "releaseAt": "2026-12-29T12:16:01+09:00",
       "preparedAt": "2026-12-29T12:12:41+09:00",
@@ -5436,6 +5474,206 @@
       "section": "테크 / IT",
       "title": "2026년, 비트코인의 화제가 사라졌나?",
       "lead": "비트코인은 금융 환경이 좋았던 2026년에도 달러 기준으로 거의 절반의 가치를 잃었다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-87d1b7eaabb5fc915da6e7a6",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "originalTitle": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "published": "2026-12-30 08:42 KST",
+      "date": "2026-12-30",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "iran 경고, 서울에 해군 작전 확대에 대한 우려 표시",
+      "lead": "대한민국의 국회의회에서 해군 부대의 운영 범위를 오만 남쪽 해역으로 확대하기 위한 결의안이 통과됐다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-d1707b465ccfc07d2c527edd",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151",
+      "originalTitle": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+      "published": "2026-12-30 08:31 KST",
+      "date": "2026-12-30",
+      "section": "한국",
+      "koreaCoverage": "international",
+      "title": "한국 국회, 호르무즈 근처 해군 임무 확대 승인, 이란 반발",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-89357328e58e54feb62b82d1",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261230/yg-reloads-its-k-pop-arsenal-with-2-group-debuts-in-2027",
+      "originalTitle": "YG reloads its K-pop arsenal with 2 group debuts in 2027",
+      "published": "2026-12-30 10:32 KST",
+      "date": "2026-12-30",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "YG엔터테인먼트, 2027년에 남녀 그룹 동시 데뷔 계획",
+      "lead": "YG엔터테인먼트는 2027년에 남녀 그룹을 동시에 데뷔시킬 계획이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-db8a31614856c3df861a3732",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261230/arrest-warrant-sought-for-man-suspected-of-ai-cheating-on-university-transfer-exam",
+      "originalTitle": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+      "published": "2026-12-30 10:32 KST",
+      "date": "2026-12-30",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "서울 서대문경찰서, 대학 이전 입시에서 AI를 이용한 도난 혐의 남성에 체포 명령 요청",
+      "lead": "서울 서대문경찰서는 이달 초 대학 이전 입시에서 AI를 이용한 도난 혐의를 받는 남성에 대해 체포 명령을 요청했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-786b728aead92bdb5a760e95",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20261230002300320",
+      "originalTitle": "KRX to hold first trading session in 2027 on Jan. 4",
+      "published": "2026-12-30 10:07 KST",
+      "date": "2026-12-30",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "국내증권거래소, 2027년 1월 4일 첫 거래회를 개최한다",
+      "lead": "국내증권거래소는 2027년 1월 4일에 첫 거래회를 개최할 것이라고 발표했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-420f568bc54a3fd36c289ec0",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+      "originalTitle": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+      "published": "2026-12-30 07:10 KST",
+      "date": "2026-12-30",
+      "section": "미국 정치",
+      "title": "트럼프, 초강대국 지도자 중 유일하게 국가의 글로벌 강력함을 약화시킨 것으로 학자들 주장",
+      "lead": "학자들은 트럼프 대통령이 초강대국 지도자들 중에서 유일하게 국가의 글로벌 강력함을 약화시킨 것으로 지적했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ce527113c4a16177e2fb5c4c",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "originalTitle": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "published": "2026-12-30 05:16 KST",
+      "date": "2026-12-30",
+      "section": "미국 정치",
+      "title": "하이킴 제프리스와 새롭게 입성한 민주당 의원들이 쿠바 공격에 대해 백스테이지에 압박을 가할 것",
+      "lead": "트럼프 행정부의 쿠바 하바나 항구에 대한 군사 공격이 민주당 의원들로부터 강한 비판을 받고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-fc4705c04a0fc5b753d66455",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+      "originalTitle": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "published": "2026-12-30 03:11 KST",
+      "date": "2026-12-30",
+      "section": "미국 정치",
+      "title": "마스ك, 줌버그, 앨트만, 아모디가 AI 관련 미국 국회 청문회에 출석",
+      "lead": "마스ك, 줌버그, 앨트만, 아모디 등 세계적으로 유명한 기술 업체 대표들이 2월에 미국 국회 앞에서 AI 관련 청문회에 출석할 예정이다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-45f05a2824e8efcf8fa3cbfd",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo",
+      "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "published": "2026-12-30 10:21 KST",
+      "date": "2026-12-30",
+      "section": "세계",
+      "title": "미국, 쿠바 공격에 대한 중국·러시아의 강력한 비판에 대응",
+      "lead": "유엔 사무총장 앙토니오 구테르레스는 미국의 공격이 국제법을 위반했다고 비판했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-490dcbcd267677f5f18b9623",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+      "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+      "published": "2026-12-30 10:21 KST",
+      "date": "2026-12-30",
+      "section": "세계",
+      "title": "구글, 크리스마스 해킹으로 최신 AI 코드 유출",
+      "lead": "구글이 크리스마스 해킹으로 최신 AI 코드가 유출됐다고 밝혔다",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-b5d418521aaeb123e753b535",
+      "source": "DW",
+      "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "By attacking Cuba, what is Trump trying to achieve?",
+      "published": "2026-12-30 06:04 KST",
+      "date": "2026-12-30",
+      "section": "세계",
+      "title": "트럼프, 쿠바 공격으로 무엇을 추구하려 하는가?",
+      "lead": "미국이 쿠바를 공격한 것은 워싱턴과 하바나 사이의 지속적인 갈등에 새로운 단계를 열었다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-4211c0c9f3411fb8e40c091a",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cq999y8ezkxxo",
+      "originalTitle": "Discount retailer Poundstretcher on brink of administration",
+      "published": "2026-12-30 01:18 KST",
+      "date": "2026-12-30",
+      "section": "금융 / 경제",
+      "title": "할인 유통사 페인드스트레처, 관리 위기로 빠져들어",
+      "lead": "할인 유통사 페인드스트레처는 채권자들로부터 10일의 기간을 갖게 되었으며, 새로운 소유자 찾기 노력이 계속되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5f13c5519aa7dc9757c0daf9",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/c34gnz0z52jko",
+      "originalTitle": "Man who sofa surfed for two years calls for housing action",
+      "published": "2026-12-29 16:10 KST",
+      "date": "2026-12-29",
+      "section": "금융 / 경제",
+      "title": "소파 위에 2년을 지내던 남성, 주거 문제 해결을 촉구",
+      "lead": "바리 게링은 주거 문제를 해결하기 위해 기관 '하우스 매플스'에 도움을 요청했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-bec81f185ab20152752c0ffa",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "originalTitle": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "published": "2026-12-30 07:09 KST",
+      "date": "2026-12-30",
+      "section": "테크 / IT",
+      "title": "오스트레일리아 출신 작가, 데뷔 해에 다수 문학상 수상한 후 AI 사용 혐의",
+      "lead": "오스트레일리아 출신 작가 카일럼 그레이브스가 2026년에 최소 8개의 문학상 수상한 후, 일부 상을 주는 기관이 그가 생성 인공지능을 활용했다는 우려를 표명했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-c2d57aacef19be930f74a7a4",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "originalTitle": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "published": "2026-12-30 06:57 KST",
+      "date": "2026-12-30",
+      "section": "테크 / IT",
+      "title": "Anthropic, 클라우드 데스크톱에서 사용자 디스크 정보 수집 테스트 중단",
+      "lead": "Anthropic은 일부 클라우드 계정의 컴퓨터 데이터를 수집하던 Umber Finch 툴을 사용자들의 반발을 받은 후 서비스를 중단했다.",
       "format": "brief",
       "importance": null
     }
