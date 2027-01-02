@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2027-01-02",
+      "releaseAt": "2027-01-02T10:39:16+09:00",
+      "preparedAt": "2027-01-02T10:36:29+09:00",
+      "generated": "2027년 01월 02일 10:39 KST",
+      "summary": "북한 지도자 김정은이 새해 첫날 평양에서 조상 묘소인 풍산 태양 궁을 방문해 조상들을 기리는 행위를 했다. 영국 기지가 미국의 금요일 저녁 공격에 사용되지 않았다. 에너지 비용 상승, 26% 상승으로 수백만 가정이 영향을 받음.",
+      "summaryLabel": "RSS 기반 한국어 브리핑",
+      "keywords": [],
+      "sourceOnly": false,
+      "groups": {
+        "korea": [
+          "news-ddf144712b4ae085d573732b",
+          "news-0082f1f5e1be95404be967b9",
+          "news-2f23665b45bfecff973dc7ca"
+        ],
+        "us_politics": [
+          "news-1899df86b0560094c242bbea",
+          "news-53c2c71c03709291168ec6d0",
+          "news-f1e31f1f3aacdb1c20973494"
+        ],
+        "world": [
+          "news-6773afea03f2da2ab33c5d7a",
+          "news-7106310d84330fd67649b393",
+          "news-5ab71696453dcf62bed7e75f"
+        ],
+        "finance": [
+          "news-159c02b3ff2f11183d656322",
+          "news-5c84324987095ec27241e8dd",
+          "news-ff1cccc66ffdeeb8cd35da5b"
+        ],
+        "tech": [
+          "news-2603d688092f125e24d39547",
+          "news-acf4378e6ca041ae43ecb075",
+          "news-e236163415a47631d60b1fd1"
+        ]
+      },
+      "internationalCount": 0
+    },
+    {
       "date": "2027-01-01",
       "releaseAt": "2027-01-01T10:41:14+09:00",
       "preparedAt": "2027-01-01T10:37:45+09:00",
@@ -6191,6 +6229,204 @@
       "section": "테크 / IT",
       "title": "트럼프, 중국 자동차를 미국 시장에서 금지하는 법안 서명",
       "lead": "트럼프가 중국 자동차를 미국 시장에서 금지하는 법안을 서명했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ddf144712b4ae085d573732b",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270102/n-korean-leader-kim-visits-mausoleum-to-honor-late-leaders-on-new-years-day",
+      "originalTitle": "N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
+      "published": "2027-01-02 10:32 KST",
+      "date": "2027-01-02",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "김정은 북한 지도자, 새해 첫날 조상 묘소 방문",
+      "lead": "북한 지도자 김정은이 새해 첫날 평양에서 조상 묘소인 풍산 태양 궁을 방문해 조상들을 기리는 행위를 했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-0082f1f5e1be95404be967b9",
+      "source": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/defense/20270102/new-year-special-what-would-s-korean-led-defense-look-like-if-opcon-is-transferred",
+      "originalTitle": "[NEW YEAR SPECIAL] What would S. Korean-led defense look like if OPCON is transferred?",
+      "published": "2027-01-02 10:32 KST",
+      "date": "2027-01-02",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "새해 특집 [OPCON 이전 시 South Korea가 주도하는 방어 체계는 어떻게 될까?]",
+      "lead": "전쟁 시 South Korea의 장군이 연합군을 지휘하기 전, 한국과 미국의 군사관들이 작전 단위를 어떻게 배치하고 지휘 구조를 재조정할지, 그리고 60만 명의 미국 군인을 기반으로 한 전투 계획을 재작성할지를 결정해야 한다는 점이 아직 해결되지 않았다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2f23665b45bfecff973dc7ca",
+      "source": "연합뉴스",
+      "url": "https://en.yna.co.kr/view/AEN20270102000600315",
+      "originalTitle": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+      "published": "2027-01-02 10:15 KST",
+      "date": "2027-01-02",
+      "section": "한국",
+      "koreaCoverage": "domestic",
+      "title": "한국 영화관 관객수 팬데믹 후 최저 기록, '아우토바이: 도우스데이' 성과 부족",
+      "lead": "한국 영화관 관객수는 팬데믹 이후 최저 수준을 기록했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-1899df86b0560094c242bbea",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "originalTitle": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "published": "2027-01-02 09:30 KST",
+      "date": "2027-01-02",
+      "section": "미국 정치",
+      "title": "미국, 이란에 대한 최신 공격에 대해 민주당 비판",
+      "lead": "미국의 이란에 대한 새로운 공격에 대해 민주당이 비판을 나타냈다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-53c2c71c03709291168ec6d0",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+      "originalTitle": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+      "published": "2027-01-02 07:42 KST",
+      "date": "2027-01-02",
+      "section": "미국 정치",
+      "title": "트럼프 행정부, 쿠바에 대한 압력을 점차 강화하다",
+      "lead": "트럼프 행정부는 쿠바의 경제와 정부에 대해 점차적인 압력을 가했으며, 공격을 명령하기 전에 이 과정을 진행했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-f1e31f1f3aacdb1c20973494",
+      "source": "NPR Politics",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+      "originalTitle": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+      "published": "2027-01-02 06:33 KST",
+      "date": "2027-01-02",
+      "section": "미국 정치",
+      "title": "트럼프, 쿠바에 대한 공격 조치 발표",
+      "lead": "트럼프 행정부는 그의 두 번째 정기에 미국의 외교적 개입을 줄이고 미국 우선 정책을 실천하겠다고 약속했지만, 실제로는 해외에서 미국 군사력의 확대를 통해 국제적 영향력을 강화하고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-6773afea03f2da2ab33c5d7a",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+      "originalTitle": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "published": "2027-01-02 08:42 KST",
+      "date": "2027-01-02",
+      "section": "세계",
+      "title": "버너엄, 트럼프와의 통화에서 이란 공격에 대한 대안을 제안, 노 10 주장",
+      "lead": "영국 기지가 미국의 금요일 저녁 공격에 사용되지 않았다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-7106310d84330fd67649b393",
+      "source": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o",
+      "originalTitle": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "published": "2027-01-02 07:20 KST",
+      "date": "2027-01-02",
+      "section": "세계",
+      "title": "이스라엘 공격, 가자에서 20명의 팔레스타인인 사망",
+      "lead": "이스라엘 공격으로 가자에서 20명의 팔레스타인인이 사망했다고 의료진과 목격자들이 말했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5ab71696453dcf62bed7e75f",
+      "source": "DW",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-xml-mrss",
+      "originalTitle": "Murder of 9-year-old Roma girl shocks Hungary",
+      "published": "2027-01-02 05:03 KST",
+      "date": "2027-01-02",
+      "section": "세계",
+      "title": "헝가리에서 9세 로마인 소녀 살해 사건, 우익 테러와 관련된 기억을 불러일으킨다",
+      "lead": "헝가리에서 로마인 소녀가 살해된 사건이 발생했다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-159c02b3ff2f11183d656322",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cmlyy8yv9z7yo",
+      "originalTitle": "Energy bills rise for millions as price cap jumps by 26%",
+      "published": "2027-01-01 19:43 KST",
+      "date": "2027-01-01",
+      "section": "금융 / 경제",
+      "title": "에너지 비용 상승, 26% 상승으로 수백만 가정이 영향을 받음",
+      "lead": "",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-5c84324987095ec27241e8dd",
+      "source": "BBC Business",
+      "url": "https://www.bbc.com/news/articles/cq62p151y2exo",
+      "originalTitle": "It's now easier to end a subscription - here's how to do it",
+      "published": "2027-01-01 17:59 KST",
+      "date": "2027-01-01",
+      "section": "금융 / 경제",
+      "title": "구독 종료가 더 쉬워졌습니다 - 어떻게 해야 할까요",
+      "lead": "기업은 구독 재계약 요금이 지불되는 경우 고객에게 경고를 해야 하며, 고객이 계약을 종료할지 결정할 수 있는 시간을 제공해야 합니다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-ff1cccc66ffdeeb8cd35da5b",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "originalTitle": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "published": "2027-01-01 02:05 KST",
+      "date": "2027-01-01",
+      "section": "금융 / 경제",
+      "title": "유가 급등, 트럼프가 이란에 대한 새로운 공격을 고려하고 있다는 보도에 따른",
+      "lead": "브렌트 원유가 2026년 초 대비 45% 상승할 전망에 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-2603d688092f125e24d39547",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "originalTitle": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "published": "2027-01-02 00:00 KST",
+      "date": "2027-01-02",
+      "section": "테크 / IT",
+      "title": "AI 세상에서 쓰이는 'meat proxy', 'agentic' 등 38개의 용어를 이해하는 방법",
+      "lead": "AI 관련 용어 중 'meat proxy', 'agentic', 'vibe coding', 'e/acc' 등이 일반 대중에게 확산되고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-acf4378e6ca041ae43ecb075",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "originalTitle": "Inside the lobbying war over the US AI laws",
+      "published": "2027-01-02 00:00 KST",
+      "date": "2027-01-02",
+      "section": "테크 / IT",
+      "title": "캘리포니아 주법사들이 AI 관련 법안을 추진하며 라이보잉 전쟁 가열",
+      "lead": "캘리포니아 주법사들이 AI 관련 법안을 추진하면서 라이보잉이 치열해지고 있다.",
+      "format": "brief",
+      "importance": null
+    },
+    {
+      "id": "news-e236163415a47631d60b1fd1",
+      "source": "BBC Tech",
+      "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+      "originalTitle": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "published": "2026-12-31 10:52 KST",
+      "date": "2026-12-31",
+      "section": "테크 / IT",
+      "title": "원문 제목 · Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "lead": "",
       "format": "brief",
       "importance": null
     }
